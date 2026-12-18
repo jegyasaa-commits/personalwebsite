@@ -27,7 +27,7 @@ A multi-page static site for three goals: winning advisory clients (fractional f
 - Writing: filter chips and live search. Deep links work, e.g. `content.html#videos`.
 - About: an expanding timeline, flip cards, and a dice roll for a random fact.
 - Contact: intent chips that rewrite the message prompt. Links can preselect one, e.g. `contact.html?intent=hire` (also `content`, `speaking`, `hi`).
-- A "Now reading" pill in the corner (dismissible). Keyboard: `G` then `H`/`W`/`C`/`A`/`M` jumps between pages.
+- An illustrated character in the bottom-right corner on every page. She blinks at random moments, her eyes follow the cursor, and clicking her opens a speech bubble with what you're reading and a Book a call link. The drawing is `ILLOS["buddy"]` inline in each page's footer; the bubble text is next to it. Keyboard: `G` then `H`/`W`/`C`/`A`/`M` jumps between pages.
 - All motion is turned off for visitors who set "reduce motion" on their device.
 
 ## Before you launch: fill in your details
@@ -35,7 +35,7 @@ A multi-page static site for three goals: winning advisory clients (fractional f
 Search the project for these placeholders:
 
 1. `Your Name` and `YN`: your name and initials (every page, plus `<title>` tags).
-2. `[startup]` in the home "Currently" note, `[City]` on About, `[Book title]` in the Now reading pill (footer of every page).
+2. `[startup]` in the home "Currently" note, `[City]` on About, `[Book title]` in the character's speech bubble (bottom of every page).
 3. `YOUR-HANDLE`, `YOUR-NEWSLETTER`: social links in the footer and on the contact page.
 4. `[...]` bracketed text: testimonials, timeline, Now list and facts on About.
 5. `$X,XXX`: pricing on `work-with-me.html`. Replace with "Let's talk" if you'd rather not publish prices.

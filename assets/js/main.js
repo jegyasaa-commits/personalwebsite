@@ -48,14 +48,48 @@
     if (!reduced) el.addEventListener("pointerenter", jiggle);
   });
 
-  /* ---------- "Now reading" pill ---------- */
-  const now = $("[data-now]");
-  if (now && store.get("now-hidden") !== "1") {
-    setTimeout(() => now.classList.remove("is-hidden"), 1800);
-    $("[data-now-close]", now)?.addEventListener("click", () => {
-      now.classList.add("is-hidden");
-      store.set("now-hidden", "1");
-    });
+  /* ---------- Corner character: blinks at random, eyes follow the cursor, click to talk ---------- */
+  const buddy = $("[data-buddy]");
+  if (buddy) {
+    const btn = $("[data-buddy-btn]", buddy);
+    const bubble = $(".bubble", buddy);
+    const blink = (twice) => {
+      buddy.classList.add("blink");
+      setTimeout(() => {
+        buddy.classList.remove("blink");
+        if (twice) setTimeout(() => blink(false), 160);
+      }, 130);
+    };
+    const loop = () => {
+      blink(Math.random() < 0.2);
+      setTimeout(loop, 2200 + Math.random() * 3800);
+    };
+    setTimeout(loop, 1600);
+
+    if (!reduced) {
+      let raf = null;
+      document.addEventListener("pointermove", (e) => {
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+          const r = btn.getBoundingClientRect();
+          const dx = e.clientX - (r.left + r.width * 0.5);
+          const dy = e.clientY - (r.top + r.height * 0.45);
+          const d = Math.hypot(dx, dy) || 1;
+          buddy.style.setProperty("--ex", ((dx / d) * 2.2).toFixed(2) + "px");
+          buddy.style.setProperty("--ey", ((dy / d) * 1.6).toFixed(2) + "px");
+          raf = null;
+        });
+      });
+    }
+
+    const setOpen = (open) => {
+      bubble.hidden = !open;
+      btn.setAttribute("aria-expanded", open);
+      if (open) blink(true);
+    };
+    btn.addEventListener("click", () => setOpen(bubble.hidden));
+    $("[data-buddy-close]", buddy)?.addEventListener("click", () => setOpen(false));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setOpen(false); });
   }
 
   /* ---------- Confetti ---------- */

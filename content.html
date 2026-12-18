@@ -140,11 +140,38 @@
     </div>
   </footer>
 
-  <aside class="now-pill is-hidden" data-now aria-label="Currently reading">
-    <span class="disc"><svg class="ink" viewBox="0 0 24 24"><path class="s" d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path class="s" d="M12 6v13.5"/></svg></span>
-    <a href="about.html#now"><span class="k">Now reading</span>[Book title]</a>
-    <button type="button" data-now-close aria-label="Hide">×</button>
-  </aside>
+  <div class="buddy" data-buddy>
+    <div class="bubble" id="buddy-bubble" role="dialog" aria-label="Say hi" hidden>
+      <button class="bubble-x" type="button" data-buddy-close aria-label="Close">×</button>
+      <p class="hand" style="margin:0 0 6px">Hi! I'm Your Name.</p>
+      <p class="bubble-k">Now reading</p>
+      <p style="margin:0 0 12px">[Book title]</p>
+      <a class="btn btn--solid btn--sm" href="contact.html?intent=hire">Book a call <span class="arrow">→</span></a>
+    </div>
+    <button class="buddy-btn" type="button" data-buddy-btn aria-expanded="false" aria-controls="buddy-bubble"><svg class="ink buddy-svg" viewBox="0 0 220 236" role="img" aria-label="Illustrated character, click to say hi">
+<g class="wob">
+  <circle class="f" cx="154" cy="122" r="15"/>
+  <path class="f" d="M64 118C56 72 80 36 114 36s58 30 48 76c-2 12-8 20-14 24l-6-36H82l-6 28c-6-2-10-4-12-10z"/>
+  <path class="s p" d="M44 236c6-44 28-66 56-74h24c28 8 50 30 56 74z"/>
+  <path class="f" d="M70 236c2-26 12-46 28-58 8 6 22 7 30-2 16 12 26 34 28 60z"/>
+  <path class="t" style="stroke:var(--card)" d="M98 196l-2 12M130 194l2 10"/>
+  <path class="s p" d="M101 136l-2 30c8 8 22 8 28 0l-2-32z"/>
+  <path class="s p" d="M143 98c8-1 10 14 0 18"/>
+  <circle class="s" cx="145" cy="124" r="4.5"/>
+  <path class="s p" d="M80 84c-2 28 8 50 26 59 10 4 22 0 30-10 10-13 11-33 8-49-14-10-50-12-64 0z"/>
+  <path class="f" d="M74 96c-4-32 18-54 44-54 26 0 40 18 32 50-6-14-16-24-30-28-12 12-30 24-46 32z"/>
+  <path class="t" style="stroke:var(--card)" d="M100 54c-10 6-16 14-18 22M126 52c8 2 14 8 18 16M140 60c3 4 5 8 6 12"/>
+  <path class="s" d="M78 92c-8 14-2 30-10 44 M86 90c-4 10-2 20-6 28"/>
+  <path class="s" d="M88 96c6-3 13-3 17 0M119 95c6-3 13-2 18 2"/>
+  <g class="eye"><g class="open"><path class="s" d="M88 106c4-4 13-4 17 0l3-2"/><ellipse class="f pupil" cx="97" cy="109" rx="3.6" ry="4.4"/></g><path class="s shut" d="M88 108c4 3 13 3 17 0"/></g>
+  <g class="eye"><g class="open"><path class="s" d="M135 106c-4-4-13-4-17 0l-3-2"/><ellipse class="f pupil" cx="127" cy="109" rx="3.6" ry="4.4"/></g><path class="s shut" d="M118 108c4 3 13 3 17 0"/></g>
+  <path class="t" d="M113 112c-2 6 0 10 3 10"/>
+  <path class="s" d="M106 130c4 2 9 2 13 0"/>
+  <path class="t" d="M88 120l-2 5M92 120l-2 5M133 120l-2 5M137 120l-2 5"/>
+</g>
+<g class="wob twinkle"><path class="s" d="M30 120v10M25 125h10"/><path class="s" d="M188 66v10M183 71h10"/></g>
+</svg></button>
+  </div>
 
   <script src="assets/js/main.js" defer></script>
 </body>
