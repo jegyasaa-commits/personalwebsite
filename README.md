@@ -67,3 +67,17 @@ Then open http://localhost:8000.
 ## Deploy on GitHub Pages (free)
 
 In the repo on GitHub, go to **Settings → Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`. Every push to `main` updates the live site.
+
+## Fonts (Loubag and Cooper BT)
+
+Headings use **Loubag** and everything else uses **Cooper BT**. Both are paid fonts, so their files are not in this repo. Until they are added, visitors see free stand-ins: Bricolage Grotesque for headings and Fraunces for body text.
+
+1. Buy a **web** licence for each (Loubag: MyFonts or Fontspring; Cooper BT: Bitstream via MyFonts).
+2. Put the `.woff2` files in `assets/fonts/`, e.g. `loubag.woff2` and `cooper-bt.woff2`.
+3. In `assets/css/style.css`, add `, url("../fonts/loubag.woff2") format("woff2")` to the end of the Loubag `src:` line, and the same for Cooper BT.
+
+## Home desk scene
+
+- The six board tiles link to `resume.html`, `builds.html`, `content.html#opeds`, `projects.html`, `work-with-me.html` and `resources.html`.
+- The laptop screen opens `about.html`. To show your photo, replace the placeholder inside `.win-photo` with `<img class="win-photo-img" src="assets/img/me.jpg" alt="">`.
+- The snake plant grows as the cursor gets closer; on phones it grows once it scrolls into view.
