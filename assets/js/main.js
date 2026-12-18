@@ -430,6 +430,60 @@
     if (gPressed) setTimeout(() => (gPressed = false), 900);
   });
 
+  /* ---------- Snake plant grows as the pointer comes closer ---------- */
+  const plant = $("[data-plant]");
+  if (plant) {
+    const setGrow = (g) => plant.style.setProperty("--grow", g.toFixed(2));
+    const touch = window.matchMedia("(hover: none)").matches;
+    if (reduced || touch) {
+      // No hover to react to: let it grow once it is on screen.
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => setGrow(1), 400); io.disconnect(); } }), { threshold: .4 });
+      io.observe(plant);
+    } else {
+      let raf = 0, last = -1;
+      document.addEventListener("pointermove", (e) => {
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          const r = plant.getBoundingClientRect();
+          const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height * .45));
+          const g = Math.max(0, Math.min(1, 1 - (d - 70) / 380));
+          const q = Math.round(g * 20) / 20; // step so leaves settle rather than jitter
+          if (q !== last) { last = q; setGrow(q); }
+        });
+      }, { passive: true });
+    }
+  }
+
+  /* ---------- Mug blinks now and then ---------- */
+  const mug = $(".mug");
+  if (mug && !reduced) {
+    const mb = () => { mug.classList.add("blink"); setTimeout(() => mug.classList.remove("blink"), 160); setTimeout(mb, 3000 + Math.random() * 4000); };
+    setTimeout(mb, 2500);
+  }
+
+  /* ---------- Interactive resume: highlight by skill ---------- */
+  const resume = $("[data-resume]");
+  if (resume) {
+    const chips = $$("[data-skill]", resume);
+    const items = $$("[data-skills]", resume);
+    const roles = items.filter((i) => i.classList.contains("tl-item"));
+    const count = $("[data-resume-count]", resume);
+    const pick = (skill) => {
+      chips.forEach((c) => c.setAttribute("aria-pressed", c.dataset.skill === skill));
+      let n = 0;
+      items.forEach((i) => {
+        const hit = skill === "all" || i.dataset.skills.split(" ").includes(skill);
+        i.classList.toggle("is-dim", !hit);
+        i.classList.toggle("is-match", hit && skill !== "all");
+        if (hit && i.classList.contains("tl-item")) n++;
+      });
+      if (count) count.textContent = skill === "all" ? `${roles.length} chapters` : `${n} of ${roles.length} chapters show this`;
+    };
+    chips.forEach((c) => c.addEventListener("click", () => pick(c.dataset.skill)));
+    pick("all");
+  }
+
   /* ---------- Footer year ---------- */
   $$("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 })();

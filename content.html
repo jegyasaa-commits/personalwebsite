@@ -12,7 +12,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Caveat:wght@500&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,100;1,9..144,300..700,100&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
@@ -51,7 +51,6 @@
 
   <main id="main">
     <section class="page-hero center" data-hero>
-      <span class="doodle spin hide-sm" style="width:34px;height:34px;left:16%;top:34%"><svg viewBox="0 0 40 40" class="ink"><g class="wob"><path class="s" d="M20 4v32M4 20h32M8 8l24 24M32 8L8 32"/></g></svg></span>
       <span class="doodle hide-sm" style="width:84px;height:48px;right:12%;top:30%"><svg viewBox="0 0 80 50" class="ink"><g class="wob"><path class="s" d="M4 40c20 0 22-34 36-30s-8 30 6 30 20-20 30-34"/></g></svg></span>
       <div class="container">
         <div class="reveal" style="width:120px;margin:0 auto 10px"><svg class="ink" viewBox="0 0 120 96" aria-hidden="true"><g class="wob">
@@ -68,15 +67,17 @@
           <div class="chips" role="group" aria-label="Filter by format">
             <button class="chip" type="button" data-filter="all" aria-pressed="true">Everything</button>
             <button class="chip" type="button" data-filter="essays" aria-pressed="false">Essays</button>
+            <button class="chip" type="button" data-filter="opeds" aria-pressed="false">Op-eds</button>
             <button class="chip" type="button" data-filter="videos" aria-pressed="false">Videos</button>
             <button class="chip" type="button" data-filter="newsletter" aria-pressed="false">Newsletter</button>
             <button class="chip" type="button" data-filter="templates" aria-pressed="false">Templates</button>
           </div>
           <label class="search"><span aria-hidden="true">⌕</span><span class="visually-hidden">Search writing</span><input type="search" placeholder="Search" data-search></label>
         </div>
-        <!-- Each row: set data-type to essays | videos | newsletter | templates, and href to the real link -->
+        <!-- Each row: set data-type to essays | opeds | videos | newsletter | templates, and href to the real link -->
         <div class="list">
           <a class="row post" data-type="essays" href="#"><span class="type">Essay</span><div><h3>The founder's job is the one only they can do</h3><p>A simple audit to find the 20% of your week that actually needs you.</p></div><span class="go">6 min <span class="arrow">→</span></span></a>
+          <a class="row post" data-type="opeds" href="#"><span class="type">Op-ed</span><div><h3>[Op-ed headline]</h3><p>[Publication] · [The argument in one line.]</p></div><span class="go">[Publication] <span class="arrow">→</span></span></a>
           <a class="row post" data-type="videos" href="#"><span class="type">Video</span><div><h3>How I run a weekly operating review</h3><p>The exact agenda, in under ten minutes.</p></div><span class="go">9 min <span class="arrow">→</span></span></a>
           <a class="row post" data-type="newsletter" href="#"><span class="type">Newsletter</span><div><h3>Investor updates people actually read</h3><p>A template and the reasoning behind every line.</p></div><span class="go">4 min <span class="arrow">→</span></span></a>
           <a class="row post" data-type="templates" href="#"><span class="type">Template</span><div><h3>The 30-60-90 for your first chief of staff</h3><p>A free template for founders hiring their first CoS.</p></div><span class="go">Free <span class="arrow">→</span></span></a>
@@ -130,6 +131,12 @@
         <li><a href="content.html">Writing</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <ul>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="builds.html">AI builds</a></li>
+        <li><a href="projects.html">Selected work</a></li>
+        <li><a href="resources.html">Resources</a></li>
       </ul>
       <ul>
         <li><a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="me noopener" target="_blank">LinkedIn</a></li>
