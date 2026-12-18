@@ -8,40 +8,41 @@
   <meta property="og:title" content="Lost · Your Name">
   <meta property="og:description" content="This page wandered off.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#FFFCF6">
+  <meta name="theme-color" content="#F4F0E9">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <script>try{var v=localStorage.getItem("vibe");if(v)document.documentElement.dataset.vibe=v}catch(e){}</script>
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="announce">Now booking intro calls for founders · <a href="contact.html?intent=hire">grab a slot</a></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter></svg>
   <header class="site-header">
     <nav class="container nav" aria-label="Main">
+      <a class="mark" href="index.html" aria-label="Your Name, home"><svg class="ink" viewBox="0 0 40 40" aria-hidden="true"><g class="wob">
+<circle class="s p" cx="20" cy="20" r="17"/>
+<path class="t" d="M12 15l4 6v6M20 15l-4 6M23 27V15l7 12V15"/></g></svg><span>Your Name</span></a>
       <ul class="nav-links">
           <li><a href="work-with-me.html">Work with me</a></li>
-          <li><a href="content.html">Content</a></li>
-      </ul>
-      <a class="wordmark" href="index.html" aria-label="Your Name, home">
-        <span class="wm-name">Your Name</span>
-        <span class="wm-tag">operator in your corner</span>
-      </a>
-      <div class="nav-actions">
-        <ul class="nav-links nav-links--right">
+          <li><a href="content.html">Writing</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-btn" type="button" data-theme-btn aria-label="Switch light or dark mode" title="Light / dark (T)">
+          <svg class="ink sun" viewBox="0 0 24 24"><circle class="s" cx="12" cy="12" r="4.5"/><path class="s" d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="ink moon" viewBox="0 0 24 24"><path class="s" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <a class="btn btn--sm" href="contact.html?intent=hire">Book a call <span class="arrow">→</span></a>
         <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
       </div>
     </nav>
     <div class="mobile-menu" id="mobile-menu">
       <ul>
           <li><a href="work-with-me.html">Work with me</a></li>
-          <li><a href="content.html">Content</a></li>
+          <li><a href="content.html">Writing</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -49,16 +50,17 @@
   </header>
 
   <main id="main">
-    <section class="lost sky" data-hero>
-      <span class="swirl" aria-hidden="true" style="width:360px;height:360px;left:-80px;top:-60px"></span>
-      <span class="sun" aria-hidden="true" style="width:90px;height:90px;right:14%;top:20%"></span>
+    <section class="lost" data-hero>
       <div class="container">
-        <div class="big">404</div>
-        <h2>This page <span class="script">wandered off</span></h2>
+        <svg class="ink illo" viewBox="0 0 340 220" aria-hidden="true">
+<path class="d plane-trail" d="M20 180c40-10 60-60 30-70s-40 40 0 40 90-50 120-90"/>
+<g class="float"><g class="wob"><path class="s p" d="M170 64l66-34-30 52-8-20z"/><path class="t" d="M198 62l38-32"/></g></g>
+<g class="wob"><path class="s" d="M262 120c0-18 26-18 26 0 0 12-14 12-14 26M275 162v2"/></g></svg>
+        <h1 style="font-size:clamp(2.4rem,5vw,3.8rem)">This page <em>wandered off</em>.</h1>
         <p class="muted">Even the best-run operations lose a file now and then.</p>
         <div class="btn-row" style="justify-content:center">
-          <a class="btn" href="index.html">Take me home <span class="arrow">→</span></a>
-          <a class="btn btn--line" href="content.html">Browse content</a>
+          <a class="btn btn--solid" href="index.html">Take me home <span class="arrow">→</span></a>
+          <a class="btn" href="content.html">Read my writing</a>
         </div>
       </div>
     </section>
@@ -66,38 +68,30 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <p class="footer-lede">Less chaos, <span class="script">more shipped.</span></p>
-          <a class="btn btn--light" href="contact.html?intent=hire">Start a conversation <span class="arrow">→</span></a>
-        </div>
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="work-with-me.html">Work with me</a></li>
-            <li><a href="content.html">Content</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Elsewhere</h4>
-          <ul>
-            <li><a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="me noopener" target="_blank">LinkedIn</a></li>
-            <li><a href="https://YOUR-NEWSLETTER.substack.com" rel="me noopener" target="_blank">Newsletter</a></li>
-            <li><a href="https://www.youtube.com/@YOUR-HANDLE" rel="me noopener" target="_blank">YouTube</a></li>
-            <li><a href="https://x.com/YOUR-HANDLE" rel="me noopener" target="_blank">X / Twitter</a></li>
-          </ul>
-        </div>
-      </div>
-      <p class="giant" aria-hidden="true">Your <span class="script">Name</span></p>
-      <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Your Name</span>
-        <span class="hide-sm">Press <kbd>V</kbd> to change the vibe</span>
-      </div>
+    <div class="container footer-row">
+      <a class="mark" href="index.html"><svg class="ink" viewBox="0 0 40 40" aria-hidden="true"><g class="wob">
+<circle class="s p" cx="20" cy="20" r="17"/>
+<path class="t" d="M12 15l4 6v6M20 15l-4 6M23 27V15l7 12V15"/></g></svg><span>Your Name</span></a>
+      <ul>
+        <li><a href="work-with-me.html">Work with me</a></li>
+        <li><a href="content.html">Writing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="https://YOUR-NEWSLETTER.substack.com" rel="me noopener" target="_blank">Newsletter</a></li>
+        <li><a href="https://www.youtube.com/@YOUR-HANDLE" rel="me noopener" target="_blank">YouTube</a></li>
+      </ul>
+      <span class="muted">© <span data-year>2026</span> · Press <kbd>T</kbd> for dark mode</span>
     </div>
   </footer>
+
+  <aside class="now-pill is-hidden" data-now aria-label="Currently reading">
+    <span class="disc"><svg class="ink" viewBox="0 0 24 24"><path class="s" d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path class="s" d="M12 6v13.5"/></svg></span>
+    <a href="about.html#now"><span class="k">Now reading</span>[Book title]</a>
+    <button type="button" data-now-close aria-label="Hide">×</button>
+  </aside>
 
   <script src="assets/js/main.js" defer></script>
 </body>

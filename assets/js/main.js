@@ -4,12 +4,11 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- Vibe (palette) shuffle ---------- */
-  const VIBES = ["Dusk sea", "Pink starry night", "Garden club", "Candy cart"];
+  /* ---------- Light / dark theme ---------- */
   const root = document.documentElement;
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
-  const savedVibe = store.get("vibe");
-  if (savedVibe) root.dataset.vibe = savedVibe;
+  const savedTheme = store.get("theme");
+  if (savedTheme) root.dataset.theme = savedTheme;
 
   const toast = (msg) => {
     let t = $(".toast");
@@ -20,13 +19,44 @@
     t._h = setTimeout(() => t.classList.remove("is-visible"), 1800);
   };
 
-  const shuffleVibe = () => {
-    const next = ((parseInt(root.dataset.vibe || "0", 10) + 1) % VIBES.length).toString();
-    root.dataset.vibe = next;
-    store.set("vibe", next);
-    toast(`Vibe: ${VIBES[next]} ✦`);
+  const toggleTheme = () => {
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    store.set("theme", next);
+    toast(next === "dark" ? "Lights off" : "Lights on");
   };
-  $$("[data-vibe-btn]").forEach((b) => b.addEventListener("click", shuffleVibe));
+  $$("[data-theme-btn]").forEach((b) => b.addEventListener("click", toggleTheme));
+
+  /* ---------- Wobbly word: letters sit slightly off, and reshuffle on hover ---------- */
+  $$("[data-wiggle]").forEach((el) => {
+    const text = el.textContent;
+    el.setAttribute("aria-label", text);
+    el.textContent = "";
+    const spans = [...text].map((ch) => {
+      const s = document.createElement("span");
+      s.textContent = ch === " " ? "\u00a0" : ch;
+      s.setAttribute("aria-hidden", "true");
+      el.appendChild(s);
+      return s;
+    });
+    const jiggle = () => spans.forEach((s) => {
+      const r = (Math.random() * 14 - 7).toFixed(1);
+      const y = (Math.random() * 10 - 5).toFixed(1);
+      s.style.transform = `translateY(${y}px) rotate(${r}deg)`;
+    });
+    jiggle();
+    if (!reduced) el.addEventListener("pointerenter", jiggle);
+  });
+
+  /* ---------- "Now reading" pill ---------- */
+  const now = $("[data-now]");
+  if (now && store.get("now-hidden") !== "1") {
+    setTimeout(() => now.classList.remove("is-hidden"), 1800);
+    $("[data-now-close]", now)?.addEventListener("click", () => {
+      now.classList.add("is-hidden");
+      store.set("now-hidden", "1");
+    });
+  }
 
   /* ---------- Confetti ---------- */
   const confetti = (n = 70) => {
@@ -34,7 +64,7 @@
     const wrap = document.createElement("div");
     wrap.className = "confetti";
     const cs = getComputedStyle(root);
-    const colors = ["--a1", "--a2", "--a3", "--a4"].map((v) => cs.getPropertyValue(v).trim());
+    const colors = ["--ink", "--tint-ink", "--muted", "--clay"].map((v) => cs.getPropertyValue(v).trim());
     for (let i = 0; i < n; i++) {
       const p = document.createElement("i");
       p.style.left = Math.random() * 100 + "vw";
@@ -271,14 +301,12 @@
   if (dice) {
     const out = $("[data-fact]");
     const facts = JSON.parse($("#facts")?.textContent || "[]");
-    const faces = ["⚀", "⚁", "⚂", "⚃", "⚄", "⚅"];
     let last = -1;
     dice.addEventListener("click", () => {
       let i;
       do { i = Math.floor(Math.random() * facts.length); } while (facts.length > 1 && i === last);
       last = i;
       dice.classList.remove("rolling"); void dice.offsetWidth; dice.classList.add("rolling");
-      dice.textContent = faces[Math.floor(Math.random() * 6)];
       out.style.opacity = 0;
       setTimeout(() => { out.textContent = facts[i]; out.style.opacity = 1; }, 250);
     });
@@ -362,7 +390,7 @@
   let gPressed = false;
   document.addEventListener("keydown", (e) => {
     if (e.target.closest("input, textarea, select, [contenteditable]") || e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.key === "v") shuffleVibe();
+    if (e.key === "t") toggleTheme();
     if (gPressed && routes[e.key]) location.href = routes[e.key];
     gPressed = e.key === "g";
     if (gPressed) setTimeout(() => (gPressed = false), 900);
