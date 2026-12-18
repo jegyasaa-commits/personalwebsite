@@ -34,7 +34,7 @@ A multi-page static site for three goals: winning advisory clients (fractional f
 
 Search the project for these placeholders:
 
-1. `Your Name` and `YN`: your name and initials (every page, plus `<title>` tags).
+1. Name is set to Jegyasa Gupta (JG monogram). Change it in the build helper if needed.
 2. `[startup]` in the home "Currently" note, `[City]` on About, `[Book title]` in the character's speech bubble (bottom of every page).
 3. `YOUR-HANDLE`, `YOUR-NEWSLETTER`: social links in the footer and on the contact page.
 4. `[...]` bracketed text: testimonials, timeline, Now list and facts on About.

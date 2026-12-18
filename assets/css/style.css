@@ -356,8 +356,8 @@ p { margin: 0 0 1em; }
 
 /* ---------- Corner character (blinks, eyes follow the cursor) ---------- */
 .buddy { position: fixed; right: clamp(8px, 2vw, 24px); bottom: 0; z-index: 40; display: flex; flex-direction: column; align-items: flex-end; pointer-events: none; }
-.buddy-btn { pointer-events: auto; width: clamp(96px, 11vw, 140px); background: none; border: 0; padding: 0; cursor: pointer; display: block; transform: translateY(14%); transition: transform .45s var(--ease); animation: peek 1s var(--ease) .8s both; }
-.buddy-btn:hover, .buddy-btn[aria-expanded="true"] { transform: translateY(4%) rotate(-3deg); }
+.buddy-btn { pointer-events: auto; width: clamp(120px, 13vw, 170px); background: none; border: 0; padding: 0; cursor: pointer; display: block; transform: translateY(6%); transition: transform .45s var(--ease); animation: peek 1s var(--ease) .8s both; }
+.buddy-btn:hover, .buddy-btn[aria-expanded="true"] { transform: translateY(0) rotate(-2deg); }
 .buddy-svg { width: 100%; height: auto; display: block; overflow: visible; }
 .buddy-svg { --ink: #1D1C1A; --card: #FBF9F5; color: #1D1C1A; }
 [data-theme="dark"] .buddy-svg { filter: drop-shadow(0 0 1px #ECE6DC) drop-shadow(0 0 1px #ECE6DC); }
