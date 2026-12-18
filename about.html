@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Your Name</title>
+  <meta name="description" content="The story, the principles and the person behind the work.">
+  <meta property="og:title" content="About · Your Name">
+  <meta property="og:description" content="The story, the principles and the person behind the work.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FFF7EC">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..800,100,1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>try{var v=localStorage.getItem("vibe");if(v)document.documentElement.dataset.vibe=v}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="index.html" aria-label="Your Name, home">
+        <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z" fill="currentColor"/></svg></span>
+        <span>Your Name</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="work-with-me.html">Work with me</a></li>
+          <li><a href="content.html">Content</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
+        <a class="btn nav-cta" href="contact.html?intent=hire">Book a call</a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="page-hero" data-hero>
+      <div class="hero-blob" aria-hidden="true" style="--mx:75;--my:40"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> Hi, I'm Your Name</span>
+          <h1>I like making <span class="squiggle">hard things</span> run smoothly.</h1>
+          <p class="lead">I'm an operator, writer and fractional chief of staff. I've spent my career in the gap between a founder's ambition and a team's capacity, and I've learned that closing it is a craft.</p>
+          <div class="btn-row">
+            <a class="btn" href="#story">Read the story <span class="arrow">↓</span></a>
+            <a class="btn btn--ghost" href="contact.html?intent=hi">Say hello</a>
+          </div>
+        </div>
+        <div class="reveal" data-delay="2" style="max-width:380px;justify-self:center;width:100%">
+          <!-- Replace with: <img src="assets/img/portrait.jpg" alt="Portrait of Your Name"> -->
+          <div class="portrait">
+            <span class="initials">YN</span>
+            <span class="hint">Your photo goes here</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY / TIMELINE -->
+    <section class="section section--alt" id="story">
+      <div class="container grid grid-2" style="align-items:start;gap:56px">
+        <div class="reveal">
+          <span class="eyebrow">The story so far</span>
+          <h2 style="margin-top:14px">How I got here.</h2>
+          <p class="muted">Click any chapter to open it. Short version: I kept ending up as the person who made things happen, so I made it the job.</p>
+        </div>
+        <div class="timeline reveal" data-delay="1">
+          <div class="tl-item is-open">
+            <button class="tl-head" type="button" aria-expanded="true"><span><span class="tl-year">Now</span><span class="tl-title">Fractional CoS and creator</span></span><span class="tl-chev" aria-hidden="true">⌄</span></button>
+            <div class="tl-body"><div><p>[What you do today: who you work with, what you're building in your content, and why you chose to go independent.]</p></div></div>
+          </div>
+          <div class="tl-item">
+            <button class="tl-head" type="button" aria-expanded="false"><span><span class="tl-year">20XX</span><span class="tl-title">[Most recent role]</span></span><span class="tl-chev" aria-hidden="true">⌄</span></button>
+            <div class="tl-body"><div><p>[One or two sentences on the role and your single most impressive, specific outcome there.]</p></div></div>
+          </div>
+          <div class="tl-item">
+            <button class="tl-head" type="button" aria-expanded="false"><span><span class="tl-year">20XX</span><span class="tl-title">[Earlier role]</span></span><span class="tl-chev" aria-hidden="true">⌄</span></button>
+            <div class="tl-body"><div><p>[What you learned here that shapes how you work with founders today.]</p></div></div>
+          </div>
+          <div class="tl-item">
+            <button class="tl-head" type="button" aria-expanded="false"><span><span class="tl-year">20XX</span><span class="tl-title">[Where it started]</span></span><span class="tl-chev" aria-hidden="true">⌄</span></button>
+            <div class="tl-body"><div><p>[Education or first job. Keep it short and human.]</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BELIEFS (flip cards) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">What I believe</span>
+            <h2>Opinions, loosely held.</h2>
+          </div>
+          <p>Tap a card to flip it.</p>
+        </div>
+        <div class="grid grid-3">
+          <button class="flip reveal" type="button" aria-pressed="false">
+            <div class="flip-inner">
+              <div class="flip-face card--a4"><span class="hint">Belief 01</span><h3>Clarity is a kindness.</h3><span class="hint">Flip ↻</span></div>
+              <div class="flip-face flip-back"><p>Most team stress comes from ambiguity, not workload. Writing down who owns what, and by when, is the cheapest morale boost there is.</p></div>
+            </div>
+          </button>
+          <button class="flip reveal" data-delay="1" type="button" aria-pressed="false">
+            <div class="flip-inner">
+              <div class="flip-face card--a3"><span class="hint">Belief 02</span><h3>Systems beat heroics.</h3><span class="hint">Flip ↻</span></div>
+              <div class="flip-face flip-back"><p>Heroics feel great and don't scale. I'd rather build a boring process that works every week than save the day every Friday.</p></div>
+            </div>
+          </button>
+          <button class="flip reveal" data-delay="2" type="button" aria-pressed="false">
+            <div class="flip-inner">
+              <div class="flip-face card--a1"><span class="hint">Belief 03</span><h3>Taste is a skill.</h3><span class="hint">Flip ↻</span></div>
+              <div class="flip-face flip-back"><p>Knowing what "good" looks like, in a doc, a hire or a plan, is learnable. It's also the thing founders most need to delegate.</p></div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUN: ROLL A FACT + NOW -->
+    <section class="section section--alt">
+      <div class="container grid grid-2" style="gap:48px;align-items:start">
+        <div class="card reveal">
+          <span class="eyebrow">Off the clock</span>
+          <h2 style="margin-top:14px;font-size:clamp(1.8rem,3vw,2.4rem)">Roll for a random fact.</h2>
+          <div class="dice-wrap">
+            <button class="dice" type="button" data-dice aria-label="Roll for a random fact">🎲</button>
+            <p class="fact" data-fact aria-live="polite" style="transition:opacity .25s">Go on, roll it.</p>
+          </div>
+          <!-- Edit these facts. Keep them short and specific. -->
+          <script type="application/json" id="facts">
+            [
+              "[Fact 1: a hobby you'd happily talk about for an hour.]",
+              "[Fact 2: somewhere you've lived or travelled that changed you.]",
+              "[Fact 3: an unpopular opinion about productivity.]",
+              "[Fact 4: the best book you've read this year.]",
+              "[Fact 5: a skill you're terrible at and still enjoy.]",
+              "[Fact 6: your go-to order at a coffee shop.]"
+            ]
+          </script>
+        </div>
+        <div class="reveal" data-delay="1">
+          <span class="eyebrow">Now</span>
+          <h2 style="margin-top:14px;font-size:clamp(1.8rem,3vw,2.4rem)">What I'm up to.</h2>
+          <ul class="now-list">
+            <li><strong>Working on</strong><span>[Current client focus, described without naming them]</span></li>
+            <li><strong>Writing</strong><span>[The essay or series you're working on]</span></li>
+            <li><strong>Reading</strong><span>[Book title, author]</span></li>
+            <li><strong>Learning</strong><span>[A skill you're actively building]</span></li>
+            <li><strong>Based in</strong><span>[City], working with founders anywhere</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container grid grid-2">
+        <a class="card card--a4 door reveal" href="work-with-me.html" data-tilt style="min-height:260px">
+          <span class="door-icon" aria-hidden="true">🧭</span>
+          <h3>Need a right hand?</h3>
+          <span class="door-go">See how I work with founders <span class="arrow">→</span></span>
+        </a>
+        <a class="card card--a2 door reveal" data-delay="1" href="content.html" data-tilt style="min-height:260px">
+          <span class="door-icon" aria-hidden="true">✍️</span>
+          <h3>Want to see how I think?</h3>
+          <span class="door-go">Read and watch <span class="arrow">→</span></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-big">Less chaos.<br>More shipped.</p>
+          <a class="btn btn--light" href="contact.html?intent=hire">Start a conversation <span class="arrow">→</span></a>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="work-with-me.html">Work with me</a></li>
+            <li><a href="content.html">Content</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="me noopener" target="_blank">LinkedIn</a></li>
+            <li><a href="https://YOUR-NEWSLETTER.substack.com" rel="me noopener" target="_blank">Newsletter</a></li>
+            <li><a href="https://www.youtube.com/@YOUR-HANDLE" rel="me noopener" target="_blank">YouTube</a></li>
+            <li><a href="https://x.com/YOUR-HANDLE" rel="me noopener" target="_blank">X / Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Your Name. Made with care and too much coffee.</span>
+        <span>Psst: press <kbd>V</kbd> to change the vibe, or <kbd>G</kbd> then <kbd>W</kbd> to jump to Work with me.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
