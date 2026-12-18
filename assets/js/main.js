@@ -5,7 +5,7 @@
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- Vibe (palette) shuffle ---------- */
-  const VIBES = ["Citrus", "Electric", "Sunset", "Retro"];
+  const VIBES = ["Dusk sea", "Pink starry night", "Garden club", "Candy cart"];
   const root = document.documentElement;
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const savedVibe = store.get("vibe");
@@ -62,7 +62,7 @@
       const open = header.classList.toggle("menu-open");
       toggle.setAttribute("aria-expanded", open);
     });
-    $$(".nav-links a", header).forEach((a) => a.addEventListener("click", () => header.classList.remove("menu-open")));
+    $$(".nav-links a, .mobile-menu a", header).forEach((a) => a.addEventListener("click", () => header.classList.remove("menu-open")));
   }
 
   /* ---------- Rotating word ---------- */
@@ -337,6 +337,19 @@
       toast("Newsletter not connected yet (see README)");
     }
   }));
+
+  /* ---------- Carousel arrows ---------- */
+  $$("[data-carousel]").forEach((wrap) => {
+    const track = $("[data-car-track]", wrap);
+    if (!track) return;
+    const step = (dir) => {
+      const card = track.firstElementChild;
+      const w = card ? card.getBoundingClientRect().width + 20 : 300;
+      track.scrollBy({ left: dir * w, behavior: reduced ? "auto" : "smooth" });
+    };
+    $("[data-car-prev]", wrap)?.addEventListener("click", () => step(-1));
+    $("[data-car-next]", wrap)?.addEventListener("click", () => step(1));
+  });
 
   /* ---------- Reveal on scroll ---------- */
   const io = "IntersectionObserver" in window && new IntersectionObserver((entries) => {

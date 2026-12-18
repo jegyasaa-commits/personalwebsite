@@ -8,107 +8,130 @@
   <meta property="og:title" content="Work with me · Your Name">
   <meta property="og:description" content="Fractional chief of staff and founder's associate engagements: sprints, retainers and embedded support for early-stage founders.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#FFF7EC">
+  <meta name="theme-color" content="#FFFCF6">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..800,100,1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>try{var v=localStorage.getItem("vibe");if(v)document.documentElement.dataset.vibe=v}catch(e){}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="announce">Now booking intro calls for founders · <a href="contact.html?intent=hire">grab a slot</a></div>
   <header class="site-header">
     <nav class="container nav" aria-label="Main">
-      <a class="logo" href="index.html" aria-label="Your Name, home">
-        <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z" fill="currentColor"/></svg></span>
-        <span>Your Name</span>
+      <ul class="nav-links">
+          <li><a href="work-with-me.html" aria-current="page">Work with me</a></li>
+          <li><a href="content.html">Content</a></li>
+      </ul>
+      <a class="wordmark" href="index.html" aria-label="Your Name, home">
+        <span class="wm-name">Your Name</span>
+        <span class="wm-tag">operator in your corner</span>
       </a>
-      <ul class="nav-links" id="nav-links">
+      <div class="nav-actions">
+        <ul class="nav-links nav-links--right">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
           <li><a href="work-with-me.html" aria-current="page">Work with me</a></li>
           <li><a href="content.html">Content</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
       </ul>
-      <div class="nav-actions">
-        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
-        <a class="btn nav-cta" href="contact.html?intent=hire">Book a call</a>
-        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
-      </div>
-    </nav>
+    </div>
   </header>
 
   <main id="main">
     <!-- HERO -->
-    <section class="page-hero" data-hero>
-      <div class="hero-blob" aria-hidden="true" style="--mx:85;--my:20"></div>
-      <div class="shapes" aria-hidden="true">
-        <span class="shape shape--circle" style="width:90px;height:90px;background:var(--a4);top:18%;right:10%;--d:.8"></span>
-        <span class="shape shape--pill" style="width:140px;height:48px;background:var(--a3);bottom:16%;right:22%;--d:-.6;--r:12deg"></span>
-      </div>
+    <section class="page-hero sky center" data-hero>
+      <span class="sun" aria-hidden="true" style="width:90px;height:90px;left:10%;top:22%"></span>
+      <span class="swirl" aria-hidden="true" style="width:340px;height:340px;right:-80px;top:-60px"></span>
+      <span class="swirl hide-sm" aria-hidden="true" style="width:220px;height:220px;left:6%;bottom:-70px;animation-direction:reverse"></span>
       <div class="container">
-        <span class="eyebrow"><span class="dot"></span> Fractional chief of staff · Founder's associate</span>
-        <h1>A second brain <span class="squiggle">with a to-do list.</span></h1>
-        <p class="lead">For early-stage founders who are doing too much. I embed with you part-time, take the operational weight, and make sure the important things actually ship.</p>
+        <span class="tag tag--butter"><span class="dot"></span> For founders doing too much</span>
+        <h1>A second brain <span class="script">with a to-do list</span></h1>
+        <p class="lead" style="margin-inline:auto">I embed with you part-time as a fractional chief of staff, take the operational weight, and make sure the important things actually ship.</p>
         <div class="btn-row">
           <a class="btn" href="#fit-finder">Find your fit in 60 seconds <span class="arrow">↓</span></a>
-          <a class="btn btn--ghost" href="contact.html?intent=hire">Skip to booking a call</a>
+          <a class="btn btn--line" href="contact.html?intent=hire">Skip to booking a call</a>
         </div>
       </div>
     </section>
 
+    <div class="ticker ticker--deep" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Sprints</span><span>Retainers</span><span>Embedded chief of staff</span><span>Operating cadence</span><span>Fundraise support</span><span>Hiring engine</span>
+        <span>Sprints</span><span>Retainers</span><span>Embedded chief of staff</span><span>Operating cadence</span><span>Fundraise support</span><span>Hiring engine</span>
+      </div>
+    </div>
+
     <!-- FIT / NOT FIT -->
-    <section class="section--tight">
-      <div class="container grid grid-2">
-        <div class="card reveal">
-          <h3>We'll work well together if…</h3>
-          <ul class="fit-list fit-yes">
-            <li><span class="ic">✓</span><span>You're a founder or CEO at pre-seed to Series B with a team of roughly 3 to 50</span></li>
-            <li><span class="ic">✓</span><span>You're the bottleneck and you know it</span></li>
-            <li><span class="ic">✓</span><span>You want someone who executes, not another advisor with opinions</span></li>
-            <li><span class="ic">✓</span><span>You'll give me real context and real access</span></li>
-          </ul>
+    <section class="section bg-grid">
+      <div class="container">
+        <div class="head center reveal">
+          <span class="tag tag--lav">Honest fit check</span>
+          <h2>Are we <span class="script">a match?</span></h2>
         </div>
-        <div class="card reveal" data-delay="1">
-          <h3>We probably won't if…</h3>
-          <ul class="fit-list fit-no">
-            <li><span class="ic">✕</span><span>You need a full-time executive assistant for calendar and travel</span></li>
-            <li><span class="ic">✕</span><span>You want a strategy deck and no one to implement it</span></li>
-            <li><span class="ic">✕</span><span>Decisions can't be delegated, even small ones</span></li>
-            <li><span class="ic">✕</span><span>You're looking for a cheap pair of hands, not a partner</span></li>
-          </ul>
+        <div class="grid grid-2">
+          <div class="card card--sky reveal">
+            <h3>We'll work well together if…</h3>
+            <ul class="fit-list">
+              <li><span class="ic">✓</span><span>You're a founder or CEO at pre-seed to Series B with a team of roughly 3 to 50</span></li>
+              <li><span class="ic">✓</span><span>You're the bottleneck and you know it</span></li>
+              <li><span class="ic">✓</span><span>You want someone who executes, not another advisor with opinions</span></li>
+              <li><span class="ic">✓</span><span>You'll give me real context and real access</span></li>
+            </ul>
+          </div>
+          <div class="card card--pink reveal" data-delay="1">
+            <h3>We probably won't if…</h3>
+            <ul class="fit-list">
+              <li><span class="ic">✕</span><span>You need a full-time executive assistant for calendar and travel</span></li>
+              <li><span class="ic">✕</span><span>You want a strategy deck and no one to implement it</span></li>
+              <li><span class="ic">✕</span><span>Decisions can't be delegated, even small ones</span></li>
+              <li><span class="ic">✕</span><span>You're looking for a cheap pair of hands, not a partner</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- WHAT I TAKE ON -->
-    <section class="section">
+    <section class="section stripes stripes--sea">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">What I take on</span>
-            <h2>Six places I make the biggest dent.</h2>
+        <div class="framed reveal">
+          <div class="head head-row">
+            <div>
+              <span class="tag tag--butter">What I take on</span>
+              <h2>Six places I make <span class="script">a dent</span></h2>
+            </div>
+            <p>Most founders hand me two or three of these: work that matters but keeps sliding because you're the only one who could do it.</p>
           </div>
-          <p>Most founders hand me two or three of these. The common thread: work that matters but keeps sliding because you're the only one who could do it.</p>
-        </div>
-        <div class="grid grid-3">
-          <div class="card reveal"><span class="tag" style="color:var(--a1)">Operations</span><h3>Operating cadence</h3><p>Weekly reviews, OKRs, dashboards and rituals that keep a growing team pointed the same way.</p></div>
-          <div class="card reveal" data-delay="1"><span class="tag" style="color:var(--a2)">Capital</span><h3>Fundraise support</h3><p>Data rooms, investor pipelines, update emails and deck reviews. Process management so you can sell.</p></div>
-          <div class="card reveal" data-delay="2"><span class="tag" style="color:var(--a3)">People</span><h3>Hiring engine</h3><p>Scorecards, job posts, interview loops and pipeline management for your next critical hires.</p></div>
-          <div class="card reveal"><span class="tag" style="color:var(--a1)">Strategy</span><h3>Planning and priorities</h3><p>Quarterly planning, board prep and the hard conversations about what you're not going to do.</p></div>
-          <div class="card reveal" data-delay="1"><span class="tag" style="color:var(--a2)">Execution</span><h3>Special projects</h3><p>The launch, the pricing change, the new market test. Scoped, owned and driven to done.</p></div>
-          <div class="card reveal" data-delay="2"><span class="tag" style="color:var(--a3)">Leverage</span><h3>Founder leverage</h3><p>Inbox triage rules, delegation systems and the comms you shouldn't be writing yourself.</p></div>
+          <div class="grid grid-3">
+            <div class="card card--lav"><span class="label">Operations</span><h3 style="margin-top:10px">Operating cadence</h3><p>Weekly reviews, OKRs, dashboards and rituals that keep a growing team pointed the same way.</p></div>
+            <div class="card card--butter"><span class="label">Capital</span><h3 style="margin-top:10px">Fundraise support</h3><p>Data rooms, investor pipelines, update emails and deck reviews, so you can focus on selling.</p></div>
+            <div class="card card--pink"><span class="label">People</span><h3 style="margin-top:10px">Hiring engine</h3><p>Scorecards, job posts, interview loops and pipeline management for your next critical hires.</p></div>
+            <div class="card card--sky"><span class="label">Strategy</span><h3 style="margin-top:10px">Planning and priorities</h3><p>Quarterly planning, board prep and the hard conversations about what you won't do.</p></div>
+            <div class="card card--peach"><span class="label">Execution</span><h3 style="margin-top:10px">Special projects</h3><p>The launch, the pricing change, the new market test. Scoped, owned and driven to done.</p></div>
+            <div class="card card--sea"><span class="label">Leverage</span><h3 style="margin-top:10px">Founder leverage</h3><p>Inbox rules, delegation systems and the comms you shouldn't be writing yourself.</p></div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- A WEEK WITH ME (tabs) -->
-    <section class="section section--alt">
+    <section class="section bg-cream">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="head head-row reveal">
           <div>
-            <span class="eyebrow">Behind the scenes</span>
-            <h2>What a week with me looks like.</h2>
+            <span class="tag tag--sky">Behind the scenes</span>
+            <h2>A week <span class="script">with me</span></h2>
           </div>
           <p>Click through the days. This is a typical retainer week; sprints are more concentrated.</p>
         </div>
@@ -120,78 +143,78 @@
             <button class="chip" role="tab" id="t-thu" aria-controls="p-thu">Thursday</button>
             <button class="chip" role="tab" id="t-fri" aria-controls="p-fri">Friday</button>
           </div>
-          <div class="card tab-panel" role="tabpanel" id="p-mon" aria-labelledby="t-mon"><h3>Set the week up</h3><p>30-minute founder sync. I come with the agenda, the open decisions and a draft plan for the week. You leave with a short list of what only you can do.</p></div>
-          <div class="card tab-panel" role="tabpanel" id="p-tue" aria-labelledby="t-tue"><h3>Heads-down project time</h3><p>Moving the big rock: the hiring loop, the board deck, the pricing analysis. You get progress, not pings.</p></div>
-          <div class="card tab-panel" role="tabpanel" id="p-wed" aria-labelledby="t-wed"><h3>Team operating review</h3><p>I run the weekly review with your leads, track commitments and chase the blockers so you don't have to play bad cop.</p></div>
-          <div class="card tab-panel" role="tabpanel" id="p-thu" aria-labelledby="t-thu"><h3>External and investor work</h3><p>Investor follow-ups, partner emails, candidate debriefs. Drafted in your voice, ready for a 30-second review.</p></div>
-          <div class="card tab-panel" role="tabpanel" id="p-fri" aria-labelledby="t-fri"><h3>Close the loops</h3><p>A short written recap: what shipped, what's stuck, what needs you next week. Your weekend stays yours.</p></div>
+          <div class="notepad tab-panel" role="tabpanel" id="p-mon" aria-labelledby="t-mon"><h3>Set the week up</h3><p>A 30-minute founder sync. I come with the agenda, the open decisions and a draft plan. You leave with a short list of what only you can do.</p></div>
+          <div class="notepad tab-panel" role="tabpanel" id="p-tue" aria-labelledby="t-tue"><h3>Heads-down project time</h3><p>Moving the big rock: the hiring loop, the board deck, the pricing analysis. You get progress, not pings.</p></div>
+          <div class="notepad tab-panel" role="tabpanel" id="p-wed" aria-labelledby="t-wed"><h3>Team operating review</h3><p>I run the weekly review with your leads, track commitments and chase blockers so you don't have to play bad cop.</p></div>
+          <div class="notepad tab-panel" role="tabpanel" id="p-thu" aria-labelledby="t-thu"><h3>External and investor work</h3><p>Investor follow-ups, partner emails, candidate debriefs. Drafted in your voice, ready for a 30-second review.</p></div>
+          <div class="notepad tab-panel" role="tabpanel" id="p-fri" aria-labelledby="t-fri"><h3>Close the loops</h3><p>A short written recap: what shipped, what's stuck, what needs you next week. Your weekend stays yours.</p></div>
         </div>
       </div>
     </section>
 
+    <div class="checker" aria-hidden="true"></div>
+
     <!-- MODELS -->
-    <section class="section" id="models">
+    <section class="section bg-grid" id="models">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">Engagement models</span>
-            <h2>Three ways to work together.</h2>
-          </div>
-          <p>Not sure which? The quiz below will tell you in three questions.</p>
+        <div class="head center reveal">
+          <span class="tag">Engagement models</span>
+          <h2>Three ways to <span class="script">work together</span></h2>
+          <p class="muted">Not sure which? The quiz below tells you in three questions.</p>
         </div>
         <div class="grid grid-3">
           <article class="card plan reveal" data-plan="sprint">
-            <span class="badge" hidden>Your best fit</span>
-            <span class="tag" style="color:var(--a1)">2 to 6 weeks</span>
-            <h3>The Sprint</h3>
-            <p class="price">From $X,XXX <small>/ project</small></p>
+            <span class="sticker sticker--pill badge" hidden>your fit!</span>
+            <span class="label">2 to 6 weeks</span>
+            <h3 style="margin-top:8px">The Sprint</h3>
+            <div class="price-badge"><span><small>from</small><strong>$X,XXX</strong><small>per project</small></span></div>
             <p class="muted">One high-stakes project, scoped tightly and shipped fast.</p>
             <ul>
               <li>Fundraise prep, planning cycle, hiring push or launch</li>
               <li>Clear deliverable and deadline agreed up front</li>
               <li>Handover doc so your team can run it after</li>
             </ul>
-            <a class="btn btn--ghost" href="contact.html?intent=hire">Start a sprint <span class="arrow">→</span></a>
+            <a class="btn btn--line" href="contact.html?intent=hire">Start a sprint <span class="arrow">→</span></a>
           </article>
-          <article class="card plan card--a4 reveal" data-delay="1" data-plan="retainer">
-            <span class="badge" hidden>Your best fit</span>
-            <span class="tag">Most popular</span>
-            <h3>The Retainer</h3>
-            <p class="price">From $X,XXX <small>/ month</small></p>
-            <p>Ongoing right hand, a set number of days a week, month to month.</p>
+          <article class="card plan card--deep reveal" data-delay="1" data-plan="retainer">
+            <span class="sticker sticker--pill badge" hidden>your fit!</span>
+            <span class="label">Most popular</span>
+            <h3 style="margin-top:8px">The Retainer</h3>
+            <div class="price-badge" style="background:var(--a3)"><span><small>from</small><strong>$X,XXX</strong><small>per month</small></span></div>
+            <p>An ongoing right hand, a set number of days a week, month to month.</p>
             <ul>
               <li>Weekly founder sync and operating cadence</li>
               <li>Rolling priority list across ops, people and capital</li>
               <li>Async access between sessions</li>
             </ul>
-            <a class="btn" href="contact.html?intent=hire">Start a retainer <span class="arrow">→</span></a>
+            <a class="btn btn--light" href="contact.html?intent=hire">Start a retainer <span class="arrow">→</span></a>
           </article>
           <article class="card plan reveal" data-delay="2" data-plan="embedded">
-            <span class="badge" hidden>Your best fit</span>
-            <span class="tag" style="color:var(--a2)">3 months +</span>
-            <h3>The Embedded CoS</h3>
-            <p class="price">From $X,XXX <small>/ month</small></p>
+            <span class="sticker sticker--pill badge" hidden>your fit!</span>
+            <span class="label">3 months +</span>
+            <h3 style="margin-top:8px">The Embedded CoS</h3>
+            <div class="price-badge" style="background:var(--a5)"><span><small>from</small><strong>$X,XXX</strong><small>per month</small></span></div>
             <p class="muted">A part-time chief of staff inside your team, in your tools and meetings.</p>
             <ul>
-              <li>Leadership team meetings and board prep</li>
+              <li>Leadership meetings and board prep</li>
               <li>Owns cross-functional initiatives end to end</li>
-              <li>Can help you hire your full-time CoS when it's time</li>
+              <li>Helps you hire your full-time CoS when it's time</li>
             </ul>
-            <a class="btn btn--ghost" href="contact.html?intent=hire">Talk about embedding <span class="arrow">→</span></a>
+            <a class="btn btn--line" href="contact.html?intent=hire">Talk about embedding <span class="arrow">→</span></a>
           </article>
         </div>
       </div>
     </section>
 
     <!-- QUIZ -->
-    <section class="section section--alt" id="fit-finder">
-      <div class="container" style="max-width:820px">
-        <div class="center reveal" style="margin-bottom:36px">
-          <span class="eyebrow">Fit finder</span>
-          <h2 style="margin-top:14px">Which setup fits you?</h2>
-          <p class="muted">Three questions. No email required.</p>
-        </div>
+    <section class="section stripes" id="fit-finder">
+      <div class="container narrow">
         <div class="quiz reveal" data-quiz>
+          <div class="center" style="margin-bottom:26px">
+            <span class="tag tag--sky">Fit finder</span>
+            <h2 style="margin:14px 0 6px">Which setup <span class="script">fits you?</span></h2>
+            <p class="muted" style="margin:0">Three questions. No email required.</p>
+          </div>
           <div class="quiz-progress" aria-hidden="true"><span></span></div>
 
           <div class="quiz-step">
@@ -202,7 +225,6 @@
               <button class="option" type="button" data-points="embedded:3">"The company is outgrowing how we operate."</button>
             </div>
           </div>
-
           <div class="quiz-step">
             <h3>2. How big is the team?</h3>
             <div class="options">
@@ -211,7 +233,6 @@
               <button class="option" type="button" data-points="embedded:3">25 or more, with a leadership team</button>
             </div>
           </div>
-
           <div class="quiz-step">
             <h3>3. How long do you want help for?</h3>
             <div class="options">
@@ -221,25 +242,14 @@
             </div>
           </div>
 
-          <div class="quiz-result" hidden aria-live="polite">
-            <div data-result="sprint">
-              <p class="result-tag"><strong>Your match</strong></p>
-              <h3>The Sprint</h3>
-              <p>You've got a defined, high-stakes project. We'll scope it tightly, ship it fast and hand it back as a system your team can run.</p>
-            </div>
-            <div data-result="retainer">
-              <p class="result-tag"><strong>Your match</strong></p>
-              <h3>The Retainer</h3>
-              <p>Your problem isn't one fire, it's the steady drip. A few days a week of consistent ownership will give you back hours and headspace.</p>
-            </div>
-            <div data-result="embedded">
-              <p class="result-tag"><strong>Your match</strong></p>
-              <h3>The Embedded CoS</h3>
-              <p>You need someone inside the leadership rhythm, owning cross-functional work end to end. Let's talk about what a quarter could look like.</p>
-            </div>
+          <div class="quiz-result center" hidden aria-live="polite">
+            <p class="note" style="justify-content:center;margin:0">your match is…</p>
+            <div data-result="sprint"><h3>The Sprint</h3><p>You've got a defined, high-stakes project. We'll scope it tightly, ship it fast and hand it back as a system your team can run.</p></div>
+            <div data-result="retainer"><h3>The Retainer</h3><p>Your problem isn't one fire, it's the steady drip. A few days a week of consistent ownership gives you back hours and headspace.</p></div>
+            <div data-result="embedded"><h3>The Embedded CoS</h3><p>You need someone inside the leadership rhythm, owning cross-functional work end to end. Let's talk about what a quarter could look like.</p></div>
             <div class="btn-row">
               <a class="btn" href="contact.html?intent=hire">Book a call about this <span class="arrow">→</span></a>
-              <a class="btn btn--ghost" href="#models">Compare all three</a>
+              <a class="btn btn--line" href="#models">Compare all three</a>
             </div>
             <p style="margin-top:18px"><button class="link-btn" type="button" data-quiz-reset>Retake the quiz</button></p>
           </div>
@@ -248,62 +258,58 @@
     </section>
 
     <!-- PROCESS -->
-    <section class="section section--ink">
+    <section class="section bg-deep">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow" style="color:var(--ink)">The process</span>
-            <h2>From first call to first win in two weeks.</h2>
-          </div>
+        <div class="head reveal">
+          <span class="tag tag--butter">The process</span>
+          <h2>First call to first win <span class="script">in two weeks</span></h2>
         </div>
         <div class="steps">
-          <div class="step reveal"><h3>Intro call</h3><p>30 minutes. You talk, I ask annoying questions. We both find out fast if this is a fit.</p></div>
-          <div class="step reveal" data-delay="1"><h3>Diagnostic</h3><p>A week of interviews and digging. You get a written map of where your time and the team's energy are leaking.</p></div>
-          <div class="step reveal" data-delay="2"><h3>Plan</h3><p>We agree the three things I'll own first, what done looks like, and how we'll communicate.</p></div>
-          <div class="step reveal" data-delay="3"><h3>Ship</h3><p>First visible win inside two weeks. Then we build the rhythm from there.</p></div>
+          <div class="step reveal"><h3>Intro call</h3><p class="muted">30 minutes. You talk, I ask annoying questions. We both find out fast if this is a fit.</p></div>
+          <div class="step reveal" data-delay="1"><h3>Diagnostic</h3><p class="muted">A week of interviews and digging. You get a written map of where time and energy are leaking.</p></div>
+          <div class="step reveal" data-delay="2"><h3>Plan</h3><p class="muted">We agree the three things I'll own first, what done looks like, and how we'll communicate.</p></div>
+          <div class="step reveal" data-delay="3"><h3>Ship</h3><p class="muted">First visible win inside two weeks. Then we build the rhythm from there.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- TESTIMONIALS (replace with real quotes) -->
-    <section class="section">
+    <!-- TESTIMONIALS (replace with real quotes before launch) -->
+    <section class="section bg-pink">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">Kind words</span>
-            <h2>From the founders I've worked with.</h2>
-          </div>
+        <div class="head center reveal">
+          <h2><span class="script">Kind words</span> from founders</h2>
         </div>
         <div class="grid grid-3">
-          <figure class="card quote reveal">
-            <blockquote>"[Add a real client quote here. Best ones name a specific result: time saved, round closed, hire made.]"</blockquote>
+          <figure class="card quote reveal" style="margin:0">
+            <span class="stars">★★★★★</span>
+            <blockquote>"[Real client quote. The best ones name a result: time saved, round closed, hire made.]"</blockquote>
             <figcaption class="who"><span class="avatar">AB</span><span><strong>[Client name]</strong><br>[Title, Company]</span></figcaption>
           </figure>
-          <figure class="card quote card--a3 reveal" data-delay="1">
-            <blockquote>"[Second quote. Aim for one that speaks to how it felt to work with you, not just what you did.]"</blockquote>
-            <figcaption class="who"><span class="avatar" style="background:var(--card)">CD</span><span><strong>[Client name]</strong><br>[Title, Company]</span></figcaption>
+          <figure class="card quote reveal" data-delay="1" style="margin:0">
+            <span class="stars">★★★★★</span>
+            <blockquote>"[Second quote, ideally about how it felt to work with you.]"</blockquote>
+            <figcaption class="who"><span class="avatar">CD</span><span><strong>[Client name]</strong><br>[Title, Company]</span></figcaption>
           </figure>
-          <figure class="card quote reveal" data-delay="2">
-            <blockquote>"[Third quote. Ideally from an investor or team member who saw the impact from the outside.]"</blockquote>
-            <figcaption class="who"><span class="avatar" style="background:var(--a1)">EF</span><span><strong>[Client name]</strong><br>[Title, Company]</span></figcaption>
+          <figure class="card quote reveal" data-delay="2" style="margin:0">
+            <span class="stars">★★★★★</span>
+            <blockquote>"[Third quote, from an investor or team member who saw the impact.]"</blockquote>
+            <figcaption class="who"><span class="avatar">EF</span><span><strong>[Client name]</strong><br>[Title, Company]</span></figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section section--alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">FAQ</span>
-            <h2>Questions founders ask me.</h2>
-          </div>
+    <!-- FAQ: colour-block accordion -->
+    <section class="section bg-grid">
+      <div class="container narrow">
+        <div class="head center reveal">
+          <span class="tag tag--lav">FAQ</span>
+          <h2>Questions <span class="script">founders ask</span></h2>
         </div>
         <div class="faq reveal">
           <details>
             <summary>What's the difference between a founder's associate and a chief of staff?</summary>
-            <div class="faq-body"><p>In practice the titles overlap. Founder's associate leans toward hands-on execution for the founder directly; chief of staff leans toward running the operating system of the leadership team. I do both, and we'll shape the role around what you need now.</p></div>
+            <div class="faq-body"><p>In practice the titles overlap. Founder's associate leans toward hands-on execution for the founder; chief of staff leans toward running the leadership team's operating system. I do both, and we shape the role around what you need now.</p></div>
           </details>
           <details>
             <summary>Why fractional instead of a full-time hire?</summary>
@@ -315,7 +321,7 @@
           </details>
           <details>
             <summary>What do you need from me to get started?</summary>
-            <div class="faq-body"><p>An hour for the kickoff, access to the tools your team uses, and permission to ask questions that might be uncomfortable. That's it.</p></div>
+            <div class="faq-body"><p>An hour for the kickoff, access to the tools your team uses, and permission to ask uncomfortable questions. That's it.</p></div>
           </details>
           <details>
             <summary>How do you handle confidentiality?</summary>
@@ -326,13 +332,12 @@
     </section>
 
     <!-- CTA -->
-    <section class="section">
-      <div class="container">
-        <div class="cta-band reveal">
-          <span class="ring"></span><span class="ring"></span><span class="ring"></span>
-          <h2>Ready to stop being the bottleneck?</h2>
-          <p>Tell me what's on your plate. If I'm not the right fit, I'll tell you who is.</p>
-          <div class="btn-row"><a class="btn btn--light" href="contact.html?intent=hire">Book an intro call <span class="arrow">→</span></a></div>
+    <section class="section stripes stripes--lav">
+      <div class="container narrow">
+        <div class="framed cta reveal">
+          <h2>Ready to stop being <span class="script">the bottleneck?</span></h2>
+          <p class="muted">Tell me what's on your plate. If I'm not the right fit, I'll tell you who is.</p>
+          <div class="btn-row"><a class="btn" href="contact.html?intent=hire">Book an intro call <span class="arrow">→</span></a></div>
         </div>
       </div>
     </section>
@@ -343,7 +348,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <p class="footer-big">Less chaos.<br>More shipped.</p>
+          <p class="footer-lede">Less chaos, <span class="script">more shipped.</span></p>
           <a class="btn btn--light" href="contact.html?intent=hire">Start a conversation <span class="arrow">→</span></a>
         </div>
         <div>
@@ -365,9 +370,10 @@
           </ul>
         </div>
       </div>
+      <p class="giant" aria-hidden="true">Your <span class="script">Name</span></p>
       <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Your Name. Made with care and too much coffee.</span>
-        <span>Psst: press <kbd>V</kbd> to change the vibe, or <kbd>G</kbd> then <kbd>W</kbd> to jump to Work with me.</span>
+        <span>© <span data-year>2026</span> Your Name</span>
+        <span class="hide-sm">Press <kbd>V</kbd> to change the vibe</span>
       </div>
     </div>
   </footer>

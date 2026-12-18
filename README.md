@@ -49,7 +49,15 @@ In `content.html`, replace `YOUR_NEWSLETTER_ENDPOINT` with your provider's form 
 
 ## Change the look
 
-All colours and fonts are CSS variables at the top of `assets/css/style.css`. `--a1` to `--a4` are the four accent colours; the `[data-vibe="1"]` to `[data-vibe="3"]` blocks below them define the other palettes.
+All colours and fonts are CSS variables at the top of `assets/css/style.css`.
+
+- `--deep` is the anchor colour (buttons, footer, dark bands). It keeps the pastels reading as premium rather than sugary, so keep it dark.
+- `--a1` to `--a6` are the pastels: sea, lavender, blush, butter, periwinkle, peach.
+- The `[data-vibe="1"]` to `[data-vibe="3"]` blocks define the other palettes the vibe button cycles through (Pink starry night, Garden club, Candy cart).
+
+Fonts: Instrument Serif (headlines), Pinyon Script (accent words, used sparingly), DM Sans (body), DM Mono (labels and buttons).
+
+Reusable building blocks: `.sky` (painted dusk background), `.bg-grid` (grid paper), `.stripes` with a `.framed` panel inside, `.notepad` (punched-hole card), `.ticker` (scrolling ribbon), `.checker` (divider), `.sticker`, `.faq` (colour-block accordion) and the `.giant` footer wordmark.
 
 ## Preview locally
 

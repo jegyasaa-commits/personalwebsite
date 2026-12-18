@@ -8,53 +8,67 @@
   <meta property="og:title" content="Content · Your Name">
   <meta property="og:description" content="Essays, videos and notes on operating, startups and building leverage as a founder.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#FFF7EC">
+  <meta name="theme-color" content="#FFFCF6">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..800,100,1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>try{var v=localStorage.getItem("vibe");if(v)document.documentElement.dataset.vibe=v}catch(e){}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="announce">Now booking intro calls for founders · <a href="contact.html?intent=hire">grab a slot</a></div>
   <header class="site-header">
     <nav class="container nav" aria-label="Main">
-      <a class="logo" href="index.html" aria-label="Your Name, home">
-        <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z" fill="currentColor"/></svg></span>
-        <span>Your Name</span>
+      <ul class="nav-links">
+          <li><a href="work-with-me.html">Work with me</a></li>
+          <li><a href="content.html" aria-current="page">Content</a></li>
+      </ul>
+      <a class="wordmark" href="index.html" aria-label="Your Name, home">
+        <span class="wm-name">Your Name</span>
+        <span class="wm-tag">operator in your corner</span>
       </a>
-      <ul class="nav-links" id="nav-links">
+      <div class="nav-actions">
+        <ul class="nav-links nav-links--right">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
           <li><a href="work-with-me.html">Work with me</a></li>
           <li><a href="content.html" aria-current="page">Content</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
       </ul>
-      <div class="nav-actions">
-        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
-        <a class="btn nav-cta" href="contact.html?intent=hire">Book a call</a>
-        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
-      </div>
-    </nav>
+    </div>
   </header>
 
   <main id="main">
     <!-- HERO -->
-    <section class="page-hero" data-hero>
-      <div class="hero-blob" aria-hidden="true" style="--mx:15;--my:30"></div>
-      <div class="shapes" aria-hidden="true">
-        <span class="shape" style="width:60px;height:60px;background:var(--a1);border-radius:14px;top:20%;right:12%;--d:.9;--r:-12deg"></span>
-        <span class="shape shape--circle" style="width:110px;height:110px;background:var(--a3);bottom:10%;right:4%;--d:-.5"></span>
-      </div>
+    <section class="page-hero bg-grid center" data-hero style="position:relative;overflow:hidden">
+      <span class="sticker float hide-sm" style="left:9%;top:22%;--fr:-10deg">fresh ideas</span>
+      <span class="sticker sticker--pill float hide-sm" style="right:10%;top:30%;background:var(--a5);--fr:8deg;transform:rotate(8deg)">new every other Sunday</span>
       <div class="container">
-        <span class="eyebrow"><span class="dot"></span> Essays · Videos · Newsletter</span>
-        <h1>Notes from the <span class="hl">operator's chair.</span></h1>
-        <p class="lead">What I learn running the engine room of early-stage companies, written up so you can steal it. Practical over profound, always.</p>
+        <span class="tag tag--sky"><span class="dot"></span> Essays · Videos · Templates</span>
+        <h1>Notes from the <span class="script">operator's chair</span></h1>
+        <p class="lead" style="margin-inline:auto">What I learn running the engine room of early-stage companies, written up so you can steal it. Practical over profound, always.</p>
       </div>
     </section>
 
+    <div class="ticker ticker--deep" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Making operations simple</span><span>Founder leverage</span><span>Templates you can steal</span><span>Making operations simple</span><span>Founder leverage</span><span>Templates you can steal</span>
+        <span>Making operations simple</span><span>Founder leverage</span><span>Templates you can steal</span><span>Making operations simple</span><span>Founder leverage</span><span>Templates you can steal</span>
+      </div>
+    </div>
+
     <!-- LIBRARY -->
-    <section class="section--tight" style="padding-bottom:clamp(64px,10vw,120px)">
+    <section class="section bg-cream">
       <div class="container" data-library>
         <div class="toolbar">
           <div class="chips" role="group" aria-label="Filter by format">
@@ -65,7 +79,7 @@
             <button class="chip" type="button" data-filter="templates" aria-pressed="false">Templates</button>
           </div>
           <label class="search">
-            <span aria-hidden="true">🔎</span>
+            <span aria-hidden="true">⌕</span>
             <span class="visually-hidden">Search content</span>
             <input type="search" placeholder="Search…" data-search>
           </label>
@@ -73,74 +87,51 @@
 
         <!-- Each card: set data-type to essays | videos | newsletter | templates, and href to the real link -->
         <div class="grid grid-3">
-          <a class="card post" data-type="essays" href="#">
-            <div class="post-thumb" style="background:var(--a4)" aria-hidden="true">✍️</div>
-            <div class="post-body"><h3>The founder's job is the one only they can do</h3><p>A simple audit to find the 20% of your week that actually needs you.</p><div class="post-meta"><span>Essay</span><span>6 min</span></div></div>
-          </a>
-          <a class="card post" data-type="videos" href="#">
-            <div class="post-thumb" style="background:var(--a3)" aria-hidden="true">▶</div>
-            <div class="post-body"><h3>How I run a weekly operating review</h3><p>The exact agenda, in under ten minutes.</p><div class="post-meta"><span>Video</span><span>9 min</span></div></div>
-          </a>
-          <a class="card post" data-type="newsletter" href="#">
-            <div class="post-thumb" style="background:var(--a1)" aria-hidden="true">✉️</div>
-            <div class="post-body"><h3>Investor updates people actually read</h3><p>A template and the reasoning behind every line.</p><div class="post-meta"><span>Newsletter</span><span>4 min</span></div></div>
-          </a>
-          <a class="card post" data-type="templates" href="#">
-            <div class="post-thumb" style="background:var(--a2);color:#fff" aria-hidden="true">🧩</div>
-            <div class="post-body"><h3>The 30-60-90 for your first chief of staff</h3><p>A free template for founders hiring their first CoS.</p><div class="post-meta"><span>Template</span><span>Free</span></div></div>
-          </a>
-          <a class="card post" data-type="essays" href="#">
-            <div class="post-thumb" style="background:var(--a3)" aria-hidden="true">🧠</div>
-            <div class="post-body"><h3>Delegation is a design problem</h3><p>Why "just hand it off" fails, and the three questions that fix it.</p><div class="post-meta"><span>Essay</span><span>8 min</span></div></div>
-          </a>
-          <a class="card post" data-type="videos" href="#">
-            <div class="post-thumb" style="background:var(--a4)" aria-hidden="true">▶</div>
-            <div class="post-body"><h3>Building a board deck in one afternoon</h3><p>A screen-share walkthrough, start to finish.</p><div class="post-meta"><span>Video</span><span>14 min</span></div></div>
-          </a>
-          <a class="card post" data-type="newsletter" href="#">
-            <div class="post-thumb" style="background:var(--a2);color:#fff" aria-hidden="true">✉️</div>
-            <div class="post-body"><h3>Where founder hours actually go</h3><p>A calendar audit you can run in 20 minutes, and what to cut first.</p><div class="post-meta"><span>Newsletter</span><span>5 min</span></div></div>
-          </a>
-          <a class="card post" data-type="templates" href="#">
-            <div class="post-thumb" style="background:var(--a1)" aria-hidden="true">📋</div>
-            <div class="post-body"><h3>Weekly operating review template</h3><p>Copy it into Notion and run your first one on Monday.</p><div class="post-meta"><span>Template</span><span>Free</span></div></div>
-          </a>
-          <a class="card post" data-type="essays" href="#">
-            <div class="post-thumb" style="background:var(--a4)" aria-hidden="true">🎯</div>
-            <div class="post-body"><h3>Three priorities, not thirty</h3><p>A planning method for teams that say yes to everything.</p><div class="post-meta"><span>Essay</span><span>7 min</span></div></div>
-          </a>
+          <a class="card card--butter post" data-type="essays" href="#"><span class="tag">Essay</span><h3>The founder's job is the one only they can do</h3><p>A simple audit to find the 20% of your week that actually needs you.</p><div class="meta"><span>6 min</span><span class="read">Read it</span></div></a>
+          <a class="card card--pink post" data-type="videos" href="#"><span class="tag tag--sky">Video</span><h3>How I run a weekly operating review</h3><p>The exact agenda, in under ten minutes.</p><div class="meta"><span>9 min</span><span class="read">Watch</span></div></a>
+          <a class="card card--sky post" data-type="newsletter" href="#"><span class="tag tag--butter">Newsletter</span><h3>Investor updates people actually read</h3><p>A template and the reasoning behind every line.</p><div class="meta"><span>4 min</span><span class="read">Read it</span></div></a>
+          <a class="card card--lav post" data-type="templates" href="#"><span class="tag">Template</span><h3>The 30-60-90 for your first chief of staff</h3><p>A free template for founders hiring their first CoS.</p><div class="meta"><span>Free</span><span class="read">Get it</span></div></a>
+          <a class="card card--peach post" data-type="essays" href="#"><span class="tag tag--lav">Essay</span><h3>Delegation is a design problem</h3><p>Why "just hand it off" fails, and three questions that fix it.</p><div class="meta"><span>8 min</span><span class="read">Read it</span></div></a>
+          <a class="card card--butter post" data-type="videos" href="#"><span class="tag tag--sky">Video</span><h3>Building a board deck in one afternoon</h3><p>A screen-share walkthrough, start to finish.</p><div class="meta"><span>14 min</span><span class="read">Watch</span></div></a>
+          <a class="card card--sky post" data-type="newsletter" href="#"><span class="tag tag--butter">Newsletter</span><h3>Where founder hours actually go</h3><p>A calendar audit you can run in 20 minutes, and what to cut first.</p><div class="meta"><span>5 min</span><span class="read">Read it</span></div></a>
+          <a class="card card--pink post" data-type="templates" href="#"><span class="tag">Template</span><h3>Weekly operating review template</h3><p>Copy it into Notion and run your first one on Monday.</p><div class="meta"><span>Free</span><span class="read">Get it</span></div></a>
+          <a class="card card--lav post" data-type="essays" href="#"><span class="tag tag--lav">Essay</span><h3>Three priorities, not thirty</h3><p>A planning method for teams that say yes to everything.</p><div class="meta"><span>7 min</span><span class="read">Read it</span></div></a>
         </div>
         <p class="empty">Nothing matches that yet. Try another word, or <a href="contact.html?intent=content">suggest a topic</a>.</p>
       </div>
     </section>
 
-    <!-- NEWSLETTER -->
-    <section class="section section--ink">
-      <div class="container" style="max-width:860px">
-        <span class="eyebrow" style="color:var(--ink)">The newsletter</span>
-        <h2 style="margin-top:16px">One useful idea, every other Sunday.</h2>
-        <p class="lead">Short, practical notes on operating, leverage and building companies. No fluff, no growth hacks, easy to unsubscribe.</p>
-        <!-- Replace action with your Substack / ConvertKit / Beehiiv form endpoint -->
-        <form class="newsletter" action="YOUR_NEWSLETTER_ENDPOINT" method="post" data-newsletter>
-          <label class="visually-hidden" for="nl-email">Email address</label>
-          <input id="nl-email" type="email" name="email" placeholder="you@company.com" required>
-          <button class="btn btn--light" type="submit">Subscribe <span class="arrow">→</span></button>
-        </form>
+    <!-- NEWSLETTER: join the list -->
+    <section class="section sky center">
+      <span class="swirl" aria-hidden="true" style="width:300px;height:300px;left:-60px;bottom:-80px"></span>
+      <span class="sun" aria-hidden="true" style="width:80px;height:80px;right:12%;top:18%"></span>
+      <div class="container narrow">
+        <div class="framed reveal">
+          <span class="tag tag--butter">The newsletter</span>
+          <h2 style="margin-top:16px">One useful idea, <span class="script">every other Sunday</span></h2>
+          <p class="muted">Short, practical notes on operating, leverage and building companies. No fluff, no growth hacks, easy to unsubscribe.</p>
+          <!-- Replace action with your Substack / Beehiiv / ConvertKit form endpoint -->
+          <form class="newsletter" action="YOUR_NEWSLETTER_ENDPOINT" method="post" data-newsletter>
+            <label class="visually-hidden" for="nl-email">Email address</label>
+            <input id="nl-email" type="email" name="email" placeholder="you@company.com" required>
+            <button class="btn" type="submit">Subscribe <span class="arrow">→</span></button>
+          </form>
+        </div>
       </div>
     </section>
 
     <!-- CROSS-LINK -->
-    <section class="section">
+    <section class="section bg-grid">
       <div class="container grid grid-2">
-        <a class="card card--a4 door reveal" href="work-with-me.html" data-tilt style="min-height:260px">
-          <span class="door-icon" aria-hidden="true">🧭</span>
+        <a class="card card--sky door reveal" href="work-with-me.html" data-tilt style="min-height:280px">
+          <div class="door-art art-sea" aria-hidden="true"></div>
           <h3>Want this applied to your company?</h3>
-          <span class="door-go">Work with me <span class="arrow">→</span></span>
+          <span class="go">Work with me <span class="arrow">→</span></span>
         </a>
-        <a class="card card--a3 door reveal" data-delay="1" href="contact.html?intent=content" data-tilt style="min-height:260px">
-          <span class="door-icon" aria-hidden="true">🎙️</span>
+        <a class="card card--pink door reveal" data-delay="1" href="contact.html?intent=content" data-tilt style="min-height:280px">
+          <div class="door-art art-swirl" aria-hidden="true"></div>
           <h3>Podcast, collab or guest post?</h3>
-          <span class="door-go">Let's make something <span class="arrow">→</span></span>
+          <span class="go">Let's make something <span class="arrow">→</span></span>
         </a>
       </div>
     </section>
@@ -151,7 +142,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <p class="footer-big">Less chaos.<br>More shipped.</p>
+          <p class="footer-lede">Less chaos, <span class="script">more shipped.</span></p>
           <a class="btn btn--light" href="contact.html?intent=hire">Start a conversation <span class="arrow">→</span></a>
         </div>
         <div>
@@ -173,9 +164,10 @@
           </ul>
         </div>
       </div>
+      <p class="giant" aria-hidden="true">Your <span class="script">Name</span></p>
       <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Your Name. Made with care and too much coffee.</span>
-        <span>Psst: press <kbd>V</kbd> to change the vibe, or <kbd>G</kbd> then <kbd>W</kbd> to jump to Work with me.</span>
+        <span>© <span data-year>2026</span> Your Name</span>
+        <span class="hide-sm">Press <kbd>V</kbd> to change the vibe</span>
       </div>
     </div>
   </footer>

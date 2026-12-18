@@ -8,55 +8,60 @@
   <meta property="og:title" content="Your Name · Fractional Chief of Staff for Founders">
   <meta property="og:description" content="Fractional founder's associate and chief of staff. I take the chaos off a founder's plate and turn it into systems, decisions and shipped work.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#FFF7EC">
+  <meta name="theme-color" content="#FFFCF6">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..800,100,1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>try{var v=localStorage.getItem("vibe");if(v)document.documentElement.dataset.vibe=v}catch(e){}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="announce">Now booking intro calls for founders · <a href="contact.html?intent=hire">grab a slot</a></div>
   <header class="site-header">
     <nav class="container nav" aria-label="Main">
-      <a class="logo" href="index.html" aria-label="Your Name, home">
-        <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z" fill="currentColor"/></svg></span>
-        <span>Your Name</span>
+      <ul class="nav-links">
+          <li><a href="work-with-me.html">Work with me</a></li>
+          <li><a href="content.html">Content</a></li>
+      </ul>
+      <a class="wordmark" href="index.html" aria-label="Your Name, home">
+        <span class="wm-name">Your Name</span>
+        <span class="wm-tag">operator in your corner</span>
       </a>
-      <ul class="nav-links" id="nav-links">
+      <div class="nav-actions">
+        <ul class="nav-links nav-links--right">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
           <li><a href="work-with-me.html">Work with me</a></li>
           <li><a href="content.html">Content</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
       </ul>
-      <div class="nav-actions">
-        <button class="vibe-btn" type="button" data-vibe-btn aria-label="Shuffle colour palette" title="Shuffle the vibe (V)"><span class="swatch"></span></button>
-        <a class="btn nav-cta" href="contact.html?intent=hire">Book a call</a>
-        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
-      </div>
-    </nav>
+    </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero" data-hero>
-      <div class="hero-blob" aria-hidden="true"></div>
-      <div class="shapes" aria-hidden="true">
-        <span class="shape shape--circle" style="width:70px;height:70px;background:var(--a3);top:14%;left:4%;--d:.6"></span>
-        <span class="shape shape--pill" style="width:120px;height:44px;background:var(--a4);bottom:12%;left:38%;--d:-.8;--r:-14deg"></span>
-        <span class="shape" style="width:46px;height:46px;background:var(--a1);border-radius:10px;top:10%;right:8%;--d:1;--r:18deg"></span>
-        <span class="shape shape--star" style="width:54px;height:54px;color:var(--a2);bottom:18%;right:4%;--d:-.5">
-          <svg viewBox="0 0 24 24"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z" fill="currentColor" stroke="#16142B" stroke-width="1"/></svg>
-        </span>
-      </div>
+    <!-- HERO: painted dusk sky -->
+    <section class="hero sky" data-hero>
+      <span class="sun" aria-hidden="true" style="width:120px;height:120px;right:8%;top:12%"></span>
+      <span class="swirl" aria-hidden="true" style="width:380px;height:380px;left:-90px;top:-80px"></span>
+      <span class="swirl hide-sm" aria-hidden="true" style="width:260px;height:260px;right:24%;bottom:-90px;animation-duration:80s"></span>
+      <span class="swirl hide-sm" aria-hidden="true" style="width:180px;height:180px;right:-40px;top:46%;animation-direction:reverse"></span>
 
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow"><span class="dot"></span> Taking on 2 new founders for Q1</span>
+          <span class="tag"><span class="dot"></span> Fractional chief of staff · Founder's associate</span>
           <h1>
             Founders, I take the
-            <span class="rotator" data-rotator aria-live="off">
+            <span class="rotator script" data-rotator aria-live="off">
               <span class="is-active">chaos</span>
               <span>busywork</span>
               <span>loose ends</span>
@@ -65,74 +70,77 @@
             </span>
             off your plate.
           </h1>
-          <p class="lead">I'm a fractional founder's associate and chief of staff. I turn the hundred open loops in your head into systems, decisions and shipped work, so you get back to the job only you can do.</p>
+          <p class="lead">I turn the hundred open loops in your head into systems, decisions and shipped work, so you get back to the job only you can do.</p>
           <div class="btn-row">
             <a class="btn" href="work-with-me.html">See how I work <span class="arrow">→</span></a>
-            <a class="btn btn--ghost" href="content.html">Read my thinking</a>
+            <a class="btn btn--line" href="content.html">Read my thinking</a>
           </div>
         </div>
 
-        <div class="hero-card reveal" data-delay="2">
-          <span class="sticker">try it ↓</span>
-          <h3>Your week, if I'm on it</h3>
-          <ul class="todo" data-todo>
-            <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#16142B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Investor update, drafted and sent</span></li>
-            <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#16142B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Hiring pipeline unblocked</span></li>
-            <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#16142B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Q1 priorities agreed by the team</span></li>
-            <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#16142B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">That "someday" project, shipped</span></li>
-          </ul>
-          <p class="todo-foot" aria-live="polite"></p>
+        <div class="reveal" data-delay="2" style="position:relative">
+          <span class="sticker float" style="top:-38px;right:-10px;--fr:-14deg">try it!</span>
+          <div class="notepad">
+            <h3>Your week, <em>if I'm on it</em></h3>
+            <ul class="todo" data-todo>
+              <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Investor update, drafted and sent</span></li>
+              <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Hiring pipeline unblocked</span></li>
+              <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Q1 priorities agreed by the team</span></li>
+              <li><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">That "someday" project, shipped</span></li>
+            </ul>
+            <p class="todo-foot" aria-live="polite"></p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Investor updates</span><span>Hiring loops</span><span>OKRs that stick</span><span>Board decks</span><span>Operating cadence</span><span>Launch plans</span><span>Fundraise prep</span><span>Team rituals</span><span>Special projects</span>
-        <span>Investor updates</span><span>Hiring loops</span><span>OKRs that stick</span><span>Board decks</span><span>Operating cadence</span><span>Launch plans</span><span>Fundraise prep</span><span>Team rituals</span><span>Special projects</span>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Investor updates</span><span>Hiring loops</span><span>OKRs that stick</span><span>Board decks</span><span>Operating cadence</span><span>Launch plans</span><span>Fundraise prep</span><span>Special projects</span>
+        <span>Investor updates</span><span>Hiring loops</span><span>OKRs that stick</span><span>Board decks</span><span>Operating cadence</span><span>Launch plans</span><span>Fundraise prep</span><span>Special projects</span>
       </div>
     </div>
 
-    <!-- DOORS -->
-    <section class="section">
+    <!-- DOORS: stripes band framing a panel -->
+    <section class="section stripes stripes--lav">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">Pick a door</span>
-            <h2>Why are you here today?</h2>
+        <div class="framed reveal">
+          <div class="head center">
+            <span class="tag tag--butter">Pick a door</span>
+            <h2>Why are you <span class="script">here</span> today?</h2>
           </div>
-          <p>Every visitor gets a different path. Choose the one that fits and I'll take it from there.</p>
-        </div>
-        <div class="grid grid-3">
-          <a class="card card--a4 door reveal" href="work-with-me.html" data-tilt>
-            <span class="door-icon" aria-hidden="true">🧭</span>
-            <h3>I'm a founder who needs a right hand</h3>
-            <p>Engagement models, how I work, and a 60-second quiz to see which setup fits you.</p>
-            <span class="door-go">Work with me <span class="arrow">→</span></span>
-          </a>
-          <a class="card card--a3 door reveal" data-delay="1" href="content.html" data-tilt>
-            <span class="door-icon" aria-hidden="true">✍️</span>
-            <h3>I want ideas I can use on Monday</h3>
-            <p>Essays, videos and field notes on operating, startups and building leverage.</p>
-            <span class="door-go">Explore content <span class="arrow">→</span></span>
-          </a>
-          <a class="card card--a2 door reveal" data-delay="2" href="about.html" data-tilt>
-            <span class="door-icon" aria-hidden="true">👋</span>
-            <h3>I want to know who you are</h3>
-            <p>The story so far, what I believe about work, and a few things you won't find on LinkedIn.</p>
-            <span class="door-go">Meet me <span class="arrow">→</span></span>
-          </a>
+          <div class="grid grid-3">
+            <a class="card card--sky door" href="work-with-me.html" data-tilt>
+              <div class="door-art art-sea" aria-hidden="true"></div>
+              <span class="label">For founders</span>
+              <h3>I need a right hand</h3>
+              <p>Engagement models, how I work, and a 60-second quiz to find your fit.</p>
+              <span class="go">Work with me <span class="arrow">→</span></span>
+            </a>
+            <a class="card card--butter door" href="content.html" data-tilt>
+              <div class="door-art art-sun" aria-hidden="true"></div>
+              <span class="label">For the curious</span>
+              <h3>I want ideas I can use on Monday</h3>
+              <p>Essays, videos and templates on operating and leverage.</p>
+              <span class="go">Explore content <span class="arrow">→</span></span>
+            </a>
+            <a class="card card--pink door" href="about.html" data-tilt>
+              <div class="door-art art-swirl" aria-hidden="true"></div>
+              <span class="label">For everyone</span>
+              <h3>I want to know who you are</h3>
+              <p>The story so far, what I believe, and a few things you won't find on LinkedIn.</p>
+              <span class="go">Meet me <span class="arrow">→</span></span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- PROBLEM PICKER -->
-    <section class="section section--alt">
+    <!-- PROBLEM PICKER on grid paper -->
+    <section class="section bg-grid">
       <div class="container picker" data-picker>
         <div class="reveal">
-          <span class="eyebrow">Be honest</span>
-          <h2>What's eating your week?</h2>
+          <span class="tag tag--sky">Be honest</span>
+          <h2 style="margin-top:16px">What's eating <span class="script">your week?</span></h2>
           <p class="muted">Tap the one that stings. I'll show you what I'd do about it.</p>
           <div class="chips" role="group" aria-label="Pick a problem">
             <button class="chip" type="button" data-pick="ops">Everything runs through me</button>
@@ -141,117 +149,127 @@
             <button class="chip" type="button" data-pick="focus">Too many priorities</button>
             <button class="chip" type="button" data-pick="projects">Projects never finish</button>
           </div>
+          <p class="note hide-sm" style="margin-top:22px">
+            <svg viewBox="0 0 70 40" aria-hidden="true"><path d="M4 8c18 2 30 10 40 22 4 4 10 6 18 4m0 0l-8-6m8 6l-7 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            the fix appears here
+          </p>
         </div>
         <div class="reveal" data-delay="1">
-          <div class="card pick-panel" data-panel="ops">
+          <div class="notepad pick-panel" data-panel="ops">
             <span class="tag">Founder bottleneck</span>
-            <h3>You're the router for every decision.</h3>
+            <h3 style="margin-top:14px">You're the router for every decision.</h3>
             <ul>
-              <li>Map where decisions actually get stuck and who should own them</li>
+              <li>Map where decisions get stuck and who should own them</li>
               <li>Set up a weekly operating cadence the team runs without you</li>
               <li>Take the recurring work (updates, reporting, follow-ups) off your desk</li>
             </ul>
-            <a class="btn" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
+            <a class="btn btn--sm" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
           </div>
-          <div class="card pick-panel" data-panel="raise">
-            <span class="tag">Fundraise</span>
-            <h3>The raise is a second full-time job.</h3>
+          <div class="notepad pick-panel" data-panel="raise">
+            <span class="tag tag--sky">Fundraise</span>
+            <h3 style="margin-top:14px">The raise is a second full-time job.</h3>
             <ul>
               <li>Build the data room, model hygiene and investor pipeline tracker</li>
               <li>Pressure-test the narrative and the deck before investors do</li>
               <li>Run the process logistics so you can focus on the meetings</li>
             </ul>
-            <a class="btn" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
+            <a class="btn btn--sm" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
           </div>
-          <div class="card pick-panel" data-panel="hire">
-            <span class="tag">Hiring</span>
-            <h3>The roles you need are still open.</h3>
+          <div class="notepad pick-panel" data-panel="hire">
+            <span class="tag tag--butter">Hiring</span>
+            <h3 style="margin-top:14px">The roles you need are still open.</h3>
             <ul>
-              <li>Write sharp role scorecards and job posts people actually finish reading</li>
+              <li>Write sharp scorecards and job posts people finish reading</li>
               <li>Design an interview loop that's fast, fair and consistent</li>
               <li>Own the pipeline admin so candidates never wait on you</li>
             </ul>
-            <a class="btn" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
+            <a class="btn btn--sm" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
           </div>
-          <div class="card pick-panel" data-panel="focus">
-            <span class="tag">Strategy</span>
-            <h3>Everything is a priority, so nothing is.</h3>
+          <div class="notepad pick-panel" data-panel="focus">
+            <span class="tag tag--lav">Strategy</span>
+            <h3 style="margin-top:14px">Everything is a priority, so nothing is.</h3>
             <ul>
               <li>Run a planning sprint that ends in three priorities, not thirty</li>
-              <li>Translate them into owners, metrics and a cadence to track them</li>
+              <li>Turn them into owners, metrics and a cadence to track them</li>
               <li>Be the person who asks "does this move the number?" every week</li>
             </ul>
-            <a class="btn" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
+            <a class="btn btn--sm" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
           </div>
-          <div class="card pick-panel" data-panel="projects">
-            <span class="tag">Execution</span>
-            <h3>Good ideas die in the backlog.</h3>
+          <div class="notepad pick-panel" data-panel="projects">
+            <span class="tag tag--sea">Execution</span>
+            <h3 style="margin-top:14px">Good ideas die in the backlog.</h3>
             <ul>
               <li>Pick up the cross-functional project nobody has time to own</li>
               <li>Scope it, staff it, and drive it to done with a clear deadline</li>
               <li>Hand it back as a working system, not a slide deck</li>
             </ul>
-            <a class="btn" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
+            <a class="btn btn--sm" href="work-with-me.html#models">How I'd plug in <span class="arrow">→</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PRINCIPLES -->
-    <section class="section">
+    <div class="checker" aria-hidden="true"></div>
+
+    <!-- PRINCIPLES on deep band -->
+    <section class="section bg-deep">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="eyebrow">How I work</span>
-            <h2>Three rules I don't break.</h2>
-          </div>
+        <div class="head center reveal">
+          <svg class="wave" style="margin:0 auto 10px;color:var(--a4)" viewBox="0 0 90 22" aria-hidden="true"><path d="M2 8c8-6 14-6 22 0s14 6 22 0 14-6 22 0 14 6 20 0M2 18c8-6 14-6 22 0s14 6 22 0 14-6 22 0 14 6 20 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h2>Three rules <span class="script">I don't break</span></h2>
         </div>
         <div class="grid grid-3">
-          <div class="card reveal"><div class="card-num">01</div><h3>Done beats discussed</h3><p>I measure my week by what shipped, not by how many meetings I sat in. You get outcomes, not status updates about outcomes.</p></div>
-          <div class="card reveal" data-delay="1"><div class="card-num">02</div><h3>Your voice, not mine</h3><p>I write the update, the doc and the email the way you would. Your team and investors should never notice a handoff.</p></div>
-          <div class="card reveal" data-delay="2"><div class="card-num">03</div><h3>Leave it better than I found it</h3><p>Every engagement ends with systems your team owns. I'm building your leverage, not your dependency on me.</p></div>
+          <div class="principle reveal"><span class="num">1</span><h3>Done beats discussed</h3><p>I measure my week by what shipped, not by meetings attended. You get outcomes, not status updates about outcomes.</p></div>
+          <div class="principle reveal" data-delay="1"><span class="num">2</span><h3>Your voice, not mine</h3><p>The update, the doc, the email: written the way you would. Your team and investors never notice a handoff.</p></div>
+          <div class="principle reveal" data-delay="2"><span class="num">3</span><h3>Leave it better</h3><p>Every engagement ends with systems your team owns. I build your leverage, not your dependency on me.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- LATEST CONTENT -->
-    <section class="section section--alt">
-      <div class="container">
-        <div class="section-head reveal">
+    <!-- LATEST CONTENT carousel -->
+    <section class="section bg-grid">
+      <div class="container" data-carousel>
+        <div class="head head-row reveal">
           <div>
-            <span class="eyebrow">Fresh off the desk</span>
-            <h2>Latest thinking</h2>
+            <span class="tag tag--lav">Fresh off the desk</span>
+            <h2>Latest <span class="script">thinking</span></h2>
           </div>
-          <a class="btn btn--ghost" href="content.html">See everything <span class="arrow">→</span></a>
+          <div class="car-nav">
+            <button class="car-btn" type="button" data-car-prev aria-label="Previous">←</button>
+            <button class="car-btn" type="button" data-car-next aria-label="Next">→</button>
+          </div>
         </div>
-        <div class="grid grid-3">
-          <a class="card post reveal" href="content.html">
-            <div class="post-thumb" style="background:var(--a4)" aria-hidden="true">✍️</div>
-            <div class="post-body"><h3>The founder's job is the one only they can do</h3><p>A simple audit to find the 20% of your week that actually needs you.</p><div class="post-meta"><span>Essay</span><span>6 min</span></div></div>
-          </a>
-          <a class="card post reveal" data-delay="1" href="content.html">
-            <div class="post-thumb" style="background:var(--a3)" aria-hidden="true">▶</div>
-            <div class="post-body"><h3>How I run a weekly operating review</h3><p>The exact agenda, in under ten minutes.</p><div class="post-meta"><span>Video</span><span>9 min</span></div></div>
-          </a>
-          <a class="card post reveal" data-delay="2" href="content.html">
-            <div class="post-thumb" style="background:var(--a1)" aria-hidden="true">✉️</div>
-            <div class="post-body"><h3>Investor updates people actually read</h3><p>A template and the reasoning behind every line.</p><div class="post-meta"><span>Newsletter</span><span>4 min</span></div></div>
-          </a>
+        <div class="carousel" data-car-track>
+          <a class="card card--butter post" href="content.html"><span class="tag">Essay</span><h3>The founder's job is the one only they can do</h3><p>A simple audit to find the 20% of your week that actually needs you.</p><div class="meta"><span>6 min</span><span class="read">Read it</span></div></a>
+          <a class="card card--pink post" href="content.html"><span class="tag tag--sky">Video</span><h3>How I run a weekly operating review</h3><p>The exact agenda, in under ten minutes.</p><div class="meta"><span>9 min</span><span class="read">Watch</span></div></a>
+          <a class="card card--sky post" href="content.html"><span class="tag tag--butter">Newsletter</span><h3>Investor updates people actually read</h3><p>A template and the reasoning behind every line.</p><div class="meta"><span>4 min</span><span class="read">Read it</span></div></a>
+          <a class="card card--lav post" href="content.html"><span class="tag">Template</span><h3>The 30-60-90 for your first chief of staff</h3><p>A free template for founders hiring their first CoS.</p><div class="meta"><span>Free</span><span class="read">Get it</span></div></a>
+          <a class="card card--peach post" href="content.html"><span class="tag tag--lav">Essay</span><h3>Delegation is a design problem</h3><p>Why "just hand it off" fails, and three questions that fix it.</p><div class="meta"><span>8 min</span><span class="read">Read it</span></div></a>
         </div>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section">
-      <div class="container">
-        <div class="cta-band reveal">
-          <span class="ring"></span><span class="ring"></span><span class="ring"></span>
-          <span class="eyebrow" style="color:var(--ink)">Let's talk</span>
-          <h2 style="margin-top:18px">Got a messy problem? Good.</h2>
-          <p>A 30-minute call, no pitch deck required. You'll leave with at least one thing you can fix this week, whether we work together or not.</p>
-          <div class="btn-row">
-            <a class="btn btn--light" href="contact.html?intent=hire">Book a call <span class="arrow">→</span></a>
-          </div>
+    <!-- JOIN THE CLUB -->
+    <section class="section--tight bg-cream" style="border-block:1.5px solid var(--line)">
+      <div class="container narrow center reveal" style="padding-block:24px">
+        <h2>Join <span class="script">the list</span></h2>
+        <p class="muted">One useful idea every other Sunday. Practical notes on operating and leverage. Easy to unsubscribe.</p>
+        <form class="newsletter" action="YOUR_NEWSLETTER_ENDPOINT" method="post" data-newsletter>
+          <label class="visually-hidden" for="home-nl">Email address</label>
+          <input id="home-nl" type="email" name="email" placeholder="you@company.com" required>
+          <button class="btn btn--soft" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CTA on pink stripes -->
+    <section class="section stripes">
+      <div class="container narrow">
+        <div class="framed cta reveal">
+          <span class="sticker sticker--pill hide-sm" style="top:-22px;left:24px;transform:rotate(-6deg)">no deck needed</span>
+          <h2>Got a messy problem? <span class="script">Good.</span></h2>
+          <p class="muted">A 30-minute call. You'll leave with at least one thing you can fix this week, whether we work together or not.</p>
+          <div class="btn-row"><a class="btn" href="contact.html?intent=hire">Book a call <span class="arrow">→</span></a></div>
         </div>
       </div>
     </section>
@@ -262,7 +280,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <p class="footer-big">Less chaos.<br>More shipped.</p>
+          <p class="footer-lede">Less chaos, <span class="script">more shipped.</span></p>
           <a class="btn btn--light" href="contact.html?intent=hire">Start a conversation <span class="arrow">→</span></a>
         </div>
         <div>
@@ -284,9 +302,10 @@
           </ul>
         </div>
       </div>
+      <p class="giant" aria-hidden="true">Your <span class="script">Name</span></p>
       <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Your Name. Made with care and too much coffee.</span>
-        <span>Psst: press <kbd>V</kbd> to change the vibe, or <kbd>G</kbd> then <kbd>W</kbd> to jump to Work with me.</span>
+        <span>© <span data-year>2026</span> Your Name</span>
+        <span class="hide-sm">Press <kbd>V</kbd> to change the vibe</span>
       </div>
     </div>
   </footer>
