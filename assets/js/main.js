@@ -7,7 +7,8 @@
   /* ---------- Vibe (palette) shuffle ---------- */
   const VIBES = ["Citrus", "Electric", "Sunset", "Retro"];
   const root = document.documentElement;
-  const savedVibe = localStorage.getItem("vibe");
+  const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+  const savedVibe = store.get("vibe");
   if (savedVibe) root.dataset.vibe = savedVibe;
 
   const toast = (msg) => {
@@ -22,7 +23,7 @@
   const shuffleVibe = () => {
     const next = ((parseInt(root.dataset.vibe || "0", 10) + 1) % VIBES.length).toString();
     root.dataset.vibe = next;
-    localStorage.setItem("vibe", next);
+    store.set("vibe", next);
     toast(`Vibe: ${VIBES[next]} ✦`);
   };
   $$("[data-vibe-btn]").forEach((b) => b.addEventListener("click", shuffleVibe));
