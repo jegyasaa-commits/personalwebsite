@@ -12,7 +12,9 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Caveat:wght@500&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,100;1,9..144,300..700,100&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/loubag-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cooper-light.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
@@ -81,32 +83,35 @@
               <i class="pin pin-l" aria-hidden="true"></i><i class="pin pin-r" aria-hidden="true"></i>
             </div>
             <div class="desk">
-              <div class="mug"><svg class="mug-svg" viewBox="0 0 130 170" aria-hidden="true">
+              <div class="mug"><svg class="mug-svg cup-svg" viewBox="0 0 150 180" aria-hidden="true">
   <g class="steam">
-    <path style="--s:0s" d="M40 82c-9-11 9-17 0-30s7-19 0-30"/>
-    <path style="--s:.5s" d="M52 80c-10-13 10-19 0-33s8-21 0-35"/>
-    <path style="--s:1s" d="M64 78c-10-13 10-20 0-34s8-22 0-38"/>
-    <path style="--s:1.5s" d="M76 80c-10-13 10-19 0-33s8-21 0-35"/>
-    <path style="--s:2s" d="M88 82c-9-11 9-17 0-30s7-19 0-30"/>
-    <path style="--s:2.5s" d="M58 82c-7-9 7-14 0-24s6-16 0-24"/>
-    <path style="--s:3s" d="M70 82c-7-9 7-14 0-24s6-16 0-24"/>
+    <path style="--s:0s" d="M62 98c-8-10 6-16 0-28s8-18 0-30"/>
+    <path style="--s:1.2s" d="M76 96c-9-12 8-18 0-32s9-20 0-36"/>
+    <path style="--s:2.4s" d="M90 98c-8-10 6-16 0-28s8-18 0-30"/>
   </g>
-  <path class="mug-handle" d="M98 106c22-4 24 34 0 34"/><path class="mug-handle-in" d="M98 106c22-4 24 34 0 34"/>
-  <path class="mug-body" d="M26 90h76v48c0 14-11 24-25 24H51c-14 0-25-10-25-24z"/>
-  <path class="mug-rim" d="M26 90h76"/>
-  <ellipse class="mug-cheek" cx="45" cy="128" rx="6" ry="3.6"/>
-  <ellipse class="mug-cheek" cx="83" cy="128" rx="6" ry="3.6"/>
-  <g class="mug-eyes"><ellipse cx="50" cy="118" rx="3.2" ry="4"/><ellipse cx="78" cy="118" rx="3.2" ry="4"/></g>
-  <path class="mug-mouth" d="M58 128q6 6 12 0"/>
-  <path class="mug-heart" d="M64 102c-2-3-7-1-5 2l5 5 5-5c2-3-3-5-5-2z"/>
+  <path class="cup-heart" d="M104 56c-3-5-11-2-8 4l8 8 8-8c3-6-5-9-8-4z"/>
+  <ellipse class="cup-saucer" cx="76" cy="160" rx="62" ry="11"/>
+  <path class="cup-swirl" d="M120 118c12-10 24 0 16 12-5 7-14 9-17 16-2 5 3 9 7 6"/>
+  <path class="cup-body" d="M28 108c2 26 12 42 30 50h36c18-8 28-24 30-50z"/>
+  <ellipse class="cup-rim" cx="76" cy="108" rx="48" ry="11"/>
+  <ellipse class="cup-tea" cx="76" cy="110" rx="39" ry="6.5"/>
+  <path class="cup-hatch" d="M48 110l6-4M56 112l9-6M66 113l10-7M78 113l10-7M90 112l8-5M100 110l4-3"/>
+  <path class="cup-shine" d="M40 122c2 10 6 18 12 24"/>
 </svg></div>
               <a class="laptop" href="about.html" aria-label="About me: open the About page">
                 <span class="lap-screen">
                   <span class="win">
                     <span class="win-bar"><i></i><i></i><i></i><span>about-me</span></span>
                     <span class="win-body">
-                      <!-- Swap the placeholder for your photo: <img class="win-photo-img" src="assets/img/me.jpg" alt=""> -->
-                      <span class="win-photo"><svg class="win-photo-ph" viewBox="0 0 80 96" aria-hidden="true"><rect width="80" height="96" fill="currentColor" opacity=".08"/><circle cx="40" cy="38" r="15" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 96c2-20 12-30 26-30s24 10 26 30" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+                      <span class="win-photo" data-blink><svg class="win-photo-svg" viewBox="150 20 724 869" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated portrait of Jegyasa">
+  <image href="assets/img/portrait.webp" x="150" y="20" width="724" height="869"/>
+  <g class="lids">
+    <ellipse cx="380" cy="393" rx="62" ry="36" transform="rotate(-6 380 393)" fill="#fff"/>
+    <ellipse cx="594" cy="350" rx="60" ry="38" transform="rotate(-8 594 350)" fill="#fff"/>
+    <circle cx="540" cy="371" r="8" fill="#fff"/>
+    <path d="M326 392Q382 428 438 388M330 394l-12 -6M342 402l-10 4M540 352Q596 386 650 342M640 350l12 -4M628 360l8 6" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg></span>
                       <span class="win-text"><b>About me</b><span>Hi, I'm Jegyasa. Here's the story, the principles and the person.</span><span class="win-cta">Open <span class="arrow">→</span></span></span>
                     </span>
                   </span>

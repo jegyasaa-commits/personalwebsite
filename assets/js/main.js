@@ -455,11 +455,12 @@
     }
   }
 
-  /* ---------- Mug blinks now and then ---------- */
-  const mug = $(".mug");
-  if (mug && !reduced) {
-    const mb = () => { mug.classList.add("blink"); setTimeout(() => mug.classList.remove("blink"), 160); setTimeout(mb, 3000 + Math.random() * 4000); };
-    setTimeout(mb, 2500);
+  /* ---------- Portrait on the laptop blinks ---------- */
+  const face = $("[data-blink]");
+  if (face && !reduced) {
+    const shut = (twice) => { face.classList.add("blink"); setTimeout(() => { face.classList.remove("blink"); if (twice) setTimeout(() => shut(false), 170); }, 140); };
+    const loop = () => { shut(Math.random() < .25); setTimeout(loop, 2400 + Math.random() * 3600); };
+    setTimeout(loop, 1800);
   }
 
   /* ---------- Interactive resume: highlight by skill ---------- */
