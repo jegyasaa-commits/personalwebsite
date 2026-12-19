@@ -463,6 +463,13 @@
     setTimeout(loop, 1800);
   }
 
+  /* ---------- Laptop chart draws itself when visible ---------- */
+  const chart = $(".chart");
+  if (chart) {
+    if (reduced) chart.classList.add("is-on");
+    else new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => chart.classList.add("is-on"), 500); o.disconnect(); } }), { threshold: .5 }).observe(chart);
+  }
+
   /* ---------- Interactive resume: highlight by skill ---------- */
   const resume = $("[data-resume]");
   if (resume) {
