@@ -307,7 +307,7 @@
       apply();
     }));
     search?.addEventListener("input", apply);
-    // Allow deep links like content.html#videos
+    // Allow deep links to a filter, e.g. page.html#filter-name
     const hash = location.hash.replace("#", "");
     const fromHash = chips.find((c) => c.dataset.filter === hash);
     if (fromHash) fromHash.click(); else apply();
@@ -420,7 +420,7 @@
   $$(".reveal").forEach((el) => (io ? io.observe(el) : el.classList.add("is-in")));
 
   /* ---------- Keyboard shortcuts ---------- */
-  const routes = { h: "index.html", w: "work-with-me.html", c: "content.html", a: "about.html", m: "contact.html" };
+  const routes = { h: "index.html", r: "resume.html", b: "builds.html", o: "opeds.html", w: "work-with-me.html", s: "resources.html", m: "contact.html" };
   let gPressed = false;
   document.addEventListener("keydown", (e) => {
     if (e.target.closest("input, textarea, select, [contenteditable]") || e.metaKey || e.ctrlKey || e.altKey) return;
