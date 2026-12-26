@@ -1,0 +1,65 @@
+{
+  "_readme": "Single source of truth for the resume. The resume page renders from this file and the AI backend answers only from it. Keep role ids short and stable (letters, digits, hyphens). skills use: ops, fundraising, hiring, strategy, ai.",
+  "name": "Jegyasa Gupta",
+  "headline": "Strategic and operational thought partner for founders",
+  "summary": "[Two or three sentences in your own voice: who you are, what you do for founders, and what you are best at.]",
+  "location": "[City]",
+  "open_to": "Fractional chief of staff and founder's associate engagements with early-stage founders.",
+  "roles": [
+    {
+      "id": "now",
+      "when": "Now",
+      "title": "Fractional chief of staff",
+      "org": "Independent",
+      "skills": ["ops", "strategy", "ai"],
+      "summary": "[Who you work with and the scope you own.]",
+      "highlights": ["[One outcome with a number in it.]"]
+    },
+    {
+      "id": "role-1",
+      "when": "20XX to 20XX",
+      "title": "[Role]",
+      "org": "[Company]",
+      "skills": ["ops", "fundraising"],
+      "summary": "[What you owned.]",
+      "highlights": ["[What changed because of you, and the proof.]"]
+    },
+    {
+      "id": "role-2",
+      "when": "20XX to 20XX",
+      "title": "[Role]",
+      "org": "[Company]",
+      "skills": ["hiring", "ops"],
+      "summary": "[The team you built or the process you designed.]",
+      "highlights": ["[The result.]"]
+    },
+    {
+      "id": "role-3",
+      "when": "20XX to 20XX",
+      "title": "[Role]",
+      "org": "[Company]",
+      "skills": ["strategy", "fundraising"],
+      "summary": "[The decision or analysis you led.]",
+      "highlights": ["[What it unlocked.]"]
+    },
+    {
+      "id": "edu",
+      "when": "20XX",
+      "title": "[Degree]",
+      "org": "[University]",
+      "skills": ["strategy"],
+      "summary": "[What you studied and anything you led there.]",
+      "highlights": []
+    }
+  ],
+  "toolkit": [
+    { "label": "Operating cadence and OKRs", "skills": ["ops"] },
+    { "label": "Board and investor updates", "skills": ["ops"] },
+    { "label": "Data rooms and pipeline", "skills": ["fundraising"] },
+    { "label": "Financial models", "skills": ["fundraising", "strategy"] },
+    { "label": "Scorecards and interview loops", "skills": ["hiring"] },
+    { "label": "Market and pricing analysis", "skills": ["strategy"] },
+    { "label": "LLM workflows and agents", "skills": ["ai"] },
+    { "label": "Notion, Airtable, Zapier", "skills": ["ai", "ops"] }
+  ]
+}

@@ -470,26 +470,121 @@
     else new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => chart.classList.add("is-on"), 500); o.disconnect(); } }), { threshold: .5 }).observe(chart);
   }
 
-  /* ---------- Interactive resume: highlight by skill ---------- */
+  /* ---------- Interactive resume (rendered from assets/data/resume.json) ---------- */
   const resume = $("[data-resume]");
   if (resume) {
-    const chips = $$("[data-skill]", resume);
-    const items = $$("[data-skills]", resume);
-    const roles = items.filter((i) => i.classList.contains("tl-item"));
+    const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+    const rolesBox = $("[data-resume-roles]", resume);
+    const toolBox = $("[data-resume-toolkit]", resume);
     const count = $("[data-resume-count]", resume);
+    const chips = $$("[data-skill]", resume);
+    let roles = [];
+
+    const setOpen = (item, open) => {
+      item.classList.toggle("is-open", open);
+      $(".tl-head", item).setAttribute("aria-expanded", open);
+    };
     const pick = (skill) => {
       chips.forEach((c) => c.setAttribute("aria-pressed", c.dataset.skill === skill));
       let n = 0;
-      items.forEach((i) => {
+      $$("[data-skills]", resume).forEach((i) => {
         const hit = skill === "all" || i.dataset.skills.split(" ").includes(skill);
         i.classList.toggle("is-dim", !hit);
         i.classList.toggle("is-match", hit && skill !== "all");
         if (hit && i.classList.contains("tl-item")) n++;
       });
-      if (count) count.textContent = skill === "all" ? `${roles.length} chapters` : `${n} of ${roles.length} chapters show this`;
+      const total = roles.length;
+      if (count) count.textContent = skill === "all" ? `${total} chapters` : `${n} of ${total} chapters show this`;
     };
     chips.forEach((c) => c.addEventListener("click", () => pick(c.dataset.skill)));
-    pick("all");
+
+    const render = (data) => {
+      roles = data.roles || [];
+      rolesBox.replaceChildren();
+      roles.forEach((r, i) => {
+        const item = el("div", "tl-item");
+        item.id = `role-${r.id}`;
+        item.dataset.role = r.id;
+        item.dataset.skills = (r.skills || []).join(" ");
+        const head = el("button", "tl-head");
+        head.type = "button";
+        head.append(el("span", "tl-year", r.when), el("span", "tl-title", r.org ? `${r.title}, ${r.org}` : r.title), el("span", "tl-chev", "+"));
+        $(".tl-chev", head).setAttribute("aria-hidden", "true");
+        const body = el("div", "tl-body"), inner = el("div");
+        if (r.summary) inner.append(el("p", null, r.summary));
+        if (r.highlights?.length) { const ul = el("ul", "tl-points"); r.highlights.forEach((h) => ul.append(el("li", null, h))); inner.append(ul); }
+        body.append(inner);
+        item.append(head, body);
+        head.addEventListener("click", () => setOpen(item, !item.classList.contains("is-open")));
+        setOpen(item, i === 0);
+        rolesBox.append(item);
+      });
+      toolBox?.replaceChildren(...(data.toolkit || []).map((t) => { const li = el("li", null, t.label); li.dataset.skills = (t.skills || []).join(" "); return li; }));
+      pick("all");
+    };
+
+    fetch("assets/data/resume.json")
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(render)
+      .catch(() => { rolesBox.replaceChildren(el("p", "muted", "The resume couldn't load. Refresh to try again.")); });
+
+    /* ---------- Ask my resume (AI) ---------- */
+    const ask = $("[data-ask]");
+    if (ask) {
+      const endpoint = ask.dataset.endpoint;
+      const log = $("[data-ask-log]", ask);
+      const form = $("[data-ask-form]", ask);
+      const input = $("input", form);
+      const button = $("button", form);
+      const history = [];
+      let busy = false;
+
+      const bubble = (who, text) => { const b = el("div", `ask-msg ask-msg--${who}`); if (text != null) b.append(el("p", null, text)); log.append(b); log.scrollTop = log.scrollHeight; return b; };
+      const cite = (ids) => {
+        $$(".tl-item", resume).forEach((i) => i.classList.remove("is-cited"));
+        const hits = ids.map((id) => document.getElementById(`role-${id}`)).filter(Boolean);
+        hits.forEach((i) => { i.classList.add("is-cited"); setOpen(i, true); });
+        return hits;
+      };
+
+      const send = async (q) => {
+        if (busy || !q) return;
+        busy = true; button.disabled = true;
+        bubble("you", q);
+        const wait = bubble("ai"); wait.classList.add("is-typing"); wait.append(el("span", "dots", "")); wait.setAttribute("aria-label", "Thinking");
+        let msg = "Something went wrong on my side. Try again in a moment.", ids = [];
+        if (!endpoint) {
+          msg = "The AI isn't connected yet. Once the backend is deployed, ask me anything here.";
+        } else {
+          try {
+            const res = await fetch(endpoint, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question: q, history: history.slice(-4) }) });
+            const data = await res.json().catch(() => ({}));
+            if (res.ok && data.answer) {
+              msg = data.answer; ids = data.role_ids || [];
+              history.push({ q, a: data.answer });
+            } else if (res.status === 429) {
+              msg = data.scope === "global" ? "I've answered a lot of questions today. Book a call and ask me in person." : "You've asked a lot in a short time. Take a breather, or book a call to keep talking.";
+            } else if (res.status === 400) {
+              msg = "Try a shorter question (400 characters max).";
+            }
+          } catch { /* network error: keep the default message */ }
+        }
+        wait.classList.remove("is-typing"); wait.removeAttribute("aria-label");
+        wait.replaceChildren(el("p", null, msg));
+        const hits = cite(ids);
+        if (hits.length) {
+          const row = el("div", "ask-cites");
+          row.append(el("span", null, "From:"));
+          hits.forEach((h) => { const a = el("a", "ask-cite", $(".tl-title", h).textContent); a.href = `#${h.id}`; row.append(a); });
+          wait.append(row);
+        }
+        log.scrollTop = log.scrollHeight;
+        busy = false; button.disabled = false; input.focus();
+      };
+
+      form.addEventListener("submit", (e) => { e.preventDefault(); const q = input.value.trim(); input.value = ""; send(q); });
+      $$("[data-ask-suggest] .chip", ask).forEach((c) => c.addEventListener("click", () => send(c.textContent.trim())));
+    }
   }
 
   /* ---------- Footer year ---------- */

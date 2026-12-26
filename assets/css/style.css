@@ -294,6 +294,36 @@ p { margin: 0 0 1em; }
 .resume .tl-item.is-dim, .skill-list li.is-dim { opacity: .28; }
 .resume .tl-item.is-match .tl-title { box-shadow: inset 0 -.4em 0 var(--tint); }
 .resume-count { margin: 0; font-size: .92rem; }
+.tl-points { margin: 0; padding: 0 0 22px 106px; color: var(--muted); }
+.tl-points li { margin-bottom: 4px; }
+@media (max-width: 600px) { .tl-points { padding-left: 18px; } }
+.resume .tl-item.is-cited { background: color-mix(in srgb, var(--tint) 55%, transparent); border-radius: 8px; box-shadow: inset 4px 0 0 var(--tint-ink); }
+.resume .tl-item { scroll-margin-top: 110px; }
+
+/* Ask my resume */
+.ask { background: var(--card); border: 1.5px solid var(--ink); border-radius: var(--radius); padding: clamp(20px, 3vw, 32px); box-shadow: 0 6px 0 var(--ink); max-width: 860px; margin: 0 auto; }
+.ask-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.ask-badge { font-size: .7rem; font-weight: 700; letter-spacing: .12em; background: #C9D6E2; color: #1D1C1A; border: 1.5px solid var(--ink); border-radius: 999px; padding: 1px 9px; }
+.ask-title { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 16px; }
+.ask-log { display: flex; flex-direction: column; gap: 10px; max-height: 360px; overflow-y: auto; margin-bottom: 14px; }
+.ask-log:empty { display: none; }
+.ask-msg { max-width: 85%; padding: 10px 14px; border-radius: 14px; border: 1.5px solid var(--ink); }
+.ask-msg p { margin: 0; }
+.ask-msg--you { align-self: flex-end; background: var(--ink); color: var(--paper); border-bottom-right-radius: 4px; }
+.ask-msg--ai { align-self: flex-start; background: var(--paper-2); border-bottom-left-radius: 4px; }
+.ask-msg .dots { display: inline-block; width: 36px; height: 10px; background: radial-gradient(circle, var(--ink) 3px, transparent 3.5px) 0 50% / 12px 10px repeat-x; animation: dots 1s steps(3) infinite; }
+@keyframes dots { from { width: 12px; } to { width: 48px; } }
+.ask-cites { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; font-size: .82rem; color: var(--muted); }
+.ask-cite { border: 1px solid var(--ink); border-radius: 999px; padding: 1px 9px; text-decoration: none; color: var(--ink); background: var(--card); }
+.ask-cite:hover { background: var(--tint); }
+.ask-form { display: flex; gap: 10px; }
+.ask-form input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: .8em 1.1em; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--paper); color: var(--ink); }
+.ask-form input:focus { outline: 3px solid color-mix(in srgb, var(--tint-ink) 45%, transparent); outline-offset: 2px; }
+.ask-form .btn:disabled { opacity: .6; pointer-events: none; }
+.ask-suggest { margin-top: 12px; }
+.ask-suggest .chip { font-size: .88rem; }
+.ask-note { margin: 12px 0 0; font-size: .82rem; color: var(--muted); }
+@media (max-width: 520px) { .ask-form { flex-direction: column; } .ask-form .btn { justify-content: center; } .ask-msg { max-width: 95%; } }
 .skill-list { list-style: none; padding: 0; margin: 0; }
 .skill-list li { padding: 9px 0; border-bottom: 1px solid var(--hair); }
 .skill-list li:last-child { border-bottom: 0; }

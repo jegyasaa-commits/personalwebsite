@@ -58,11 +58,36 @@
       <div class="container">
         <span class="kicker reveal">Resume</span>
         <h1 class="reveal">Resume, but make it <em>interactive</em>.</h1>
-        <p class="lead reveal" style="margin-inline:auto">Pick the skill you care about. The roles that prove it light up, and the rest step back.</p>
+        <p class="lead reveal" style="margin-inline:auto">Ask it a question or pick a skill. The roles that prove it light up.</p>
       </div>
     </section>
 
-    <section class="section" style="padding-top:0">
+    <!-- ASK MY RESUME. After deploying the backend, paste its AskEndpoint URL into data-endpoint. -->
+    <section class="section--tight" style="padding-top:0">
+      <div class="container">
+        <div class="ask reveal" data-ask data-endpoint="">
+          <div class="ask-top">
+            <span class="kicker" style="margin:0">Ask my resume</span>
+            <span class="ask-badge">AI</span>
+          </div>
+          <h2 class="ask-title">What do you want to <em>know?</em></h2>
+          <div class="ask-log" data-ask-log aria-live="polite"></div>
+          <form class="ask-form" data-ask-form>
+            <label class="visually-hidden" for="ask-q">Your question</label>
+            <input id="ask-q" name="q" maxlength="400" autocomplete="off" placeholder="e.g. Has she worked on a fundraise?" required>
+            <button class="btn btn--solid" type="submit">Ask <span class="arrow">→</span></button>
+          </form>
+          <div class="chips ask-suggest" data-ask-suggest>
+            <button class="chip" type="button">What does she do for founders?</button>
+            <button class="chip" type="button">Has she supported a fundraise?</button>
+            <button class="chip" type="button">What has she built with AI?</button>
+          </div>
+          <p class="ask-note">AI answers drawn only from the resume below. Roles it relies on light up.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(24px,4vw,48px)">
       <div class="container resume" data-resume>
         <div class="toolbar">
           <div class="chips" role="group" aria-label="Highlight by skill">
@@ -77,43 +102,13 @@
         </div>
 
         <div class="resume-grid">
-          <div class="timeline">
-            <!-- One block per role. data-skills takes any of: ops fundraising hiring strategy ai -->
-            <div class="tl-item is-open" data-skills="ops strategy ai">
-              <button class="tl-head" type="button" aria-expanded="true"><span class="tl-year">Now</span><span class="tl-title">Fractional chief of staff, independent</span><span class="tl-chev" aria-hidden="true">+</span></button>
-              <div class="tl-body"><div><p>[Who you work with, the scope you own, and one outcome with a number in it.]</p></div></div>
-            </div>
-            <div class="tl-item" data-skills="ops fundraising">
-              <button class="tl-head" type="button" aria-expanded="false"><span class="tl-year">20XX</span><span class="tl-title">[Role] at [Company]</span><span class="tl-chev" aria-hidden="true">+</span></button>
-              <div class="tl-body"><div><p>[What you owned, what changed because of you, and the proof.]</p></div></div>
-            </div>
-            <div class="tl-item" data-skills="hiring ops">
-              <button class="tl-head" type="button" aria-expanded="false"><span class="tl-year">20XX</span><span class="tl-title">[Role] at [Company]</span><span class="tl-chev" aria-hidden="true">+</span></button>
-              <div class="tl-body"><div><p>[The team you built or the process you designed, with a result.]</p></div></div>
-            </div>
-            <div class="tl-item" data-skills="strategy fundraising">
-              <button class="tl-head" type="button" aria-expanded="false"><span class="tl-year">20XX</span><span class="tl-title">[Role] at [Company]</span><span class="tl-chev" aria-hidden="true">+</span></button>
-              <div class="tl-body"><div><p>[The decision or analysis you led and what it unlocked.]</p></div></div>
-            </div>
-            <div class="tl-item" data-skills="strategy">
-              <button class="tl-head" type="button" aria-expanded="false"><span class="tl-year">20XX</span><span class="tl-title">[Degree], [University]</span><span class="tl-chev" aria-hidden="true">+</span></button>
-              <div class="tl-body"><div><p>[One line on what you studied and anything you led there.]</p></div></div>
-            </div>
-          </div>
+          <!-- Roles are rendered from assets/data/resume.json -->
+          <div class="timeline" data-resume-roles><p class="muted">Loading the resume…</p></div>
 
           <aside class="resume-side">
             <div class="card">
               <span class="kicker">Toolkit</span>
-              <ul class="skill-list">
-                <li data-skills="ops">Operating cadence and OKRs</li>
-                <li data-skills="ops">Board and investor updates</li>
-                <li data-skills="fundraising">Data rooms and pipeline</li>
-                <li data-skills="fundraising strategy">Financial models</li>
-                <li data-skills="hiring">Scorecards and interview loops</li>
-                <li data-skills="strategy">Market and pricing analysis</li>
-                <li data-skills="ai">LLM workflows and agents</li>
-                <li data-skills="ai ops">Notion, Airtable, Zapier</li>
-              </ul>
+              <ul class="skill-list" data-resume-toolkit></ul>
             </div>
             <div class="card card--tint">
               <span class="kicker">Want the PDF?</span>

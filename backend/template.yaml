@@ -1,0 +1,125 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Ask-my-resume API for jegyasa.com (Lambda + HTTP API + DynamoDB rate limits)
+
+Parameters:
+  ApiKeyParameterName:
+    Type: String
+    Default: jegyasa-site/anthropic-api-key
+    Description: Name (without the leading slash) of the SSM SecureString parameter holding the Anthropic API key. Create it before deploying.
+  AllowedOrigins:
+    Type: CommaDelimitedList
+    Default: https://jegyasa.com,https://www.jegyasa.com
+  Model:
+    Type: String
+    Default: claude-opus-5-6
+  LimitPerIpHour:
+    Type: Number
+    Default: 10
+  LimitPerIpDay:
+    Type: Number
+    Default: 30
+  LimitGlobalDay:
+    Type: Number
+    Default: 500
+    Description: Hard cap on answered questions per day across all visitors.
+  BudgetEmail:
+    Type: String
+    Default: ""
+    Description: Optional. Email for an AWS monthly budget alert on this account.
+  MonthlyBudgetUsd:
+    Type: Number
+    Default: 10
+
+Conditions:
+  HasBudgetEmail: !Not [!Equals [!Ref BudgetEmail, ""]]
+
+Resources:
+  Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: !Ref AllowedOrigins
+        AllowMethods: [POST]
+        AllowHeaders: [content-type]
+        MaxAge: 600
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 10
+        ThrottlingRateLimit: 5
+
+  RateTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+      TimeToLiveSpecification:
+        AttributeName: expires_at
+        Enabled: true
+
+  AskFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: src/handler.handler
+      Runtime: nodejs22.x
+      Architectures: [arm64]
+      MemorySize: 256
+      Timeout: 30
+      ReservedConcurrentExecutions: 5
+      Environment:
+        Variables:
+          API_KEY_PARAM: !Sub /${ApiKeyParameterName}
+          ALLOWED_ORIGINS: !Join [",", !Ref AllowedOrigins]
+          MODEL: !Ref Model
+          RATE_TABLE: !Ref RateTable
+          IP_SALT: !Ref AWS::StackId
+          LIMIT_PER_IP_HOUR: !Ref LimitPerIpHour
+          LIMIT_PER_IP_DAY: !Ref LimitPerIpDay
+          LIMIT_GLOBAL_DAY: !Ref LimitGlobalDay
+      Policies:
+        - DynamoDBCrudPolicy:
+            TableName: !Ref RateTable
+        - SSMParameterReadPolicy:
+            ParameterName: !Ref ApiKeyParameterName
+      Events:
+        Ask:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref Api
+            Path: /ask
+            Method: POST
+
+  AskFunctionLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${AskFunction}
+      RetentionInDays: 14
+
+  MonthlyBudget:
+    Type: AWS::Budgets::Budget
+    Condition: HasBudgetEmail
+    Properties:
+      Budget:
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit:
+          Amount: !Ref MonthlyBudgetUsd
+          Unit: USD
+      NotificationsWithSubscribers:
+        - Notification:
+            NotificationType: ACTUAL
+            ComparisonOperator: GREATER_THAN
+            Threshold: 80
+          Subscribers:
+            - SubscriptionType: EMAIL
+              Address: !Ref BudgetEmail
+
+Outputs:
+  AskEndpoint:
+    Description: Paste this into data-endpoint on the resume page.
+    Value: !Sub https://${Api}.execute-api.${AWS::Region}.amazonaws.com/ask

@@ -1,0 +1,18 @@
+{
+  "name": "jegyasa-ask-resume",
+  "private": true,
+  "type": "module",
+  "description": "AWS Lambda that answers questions about the resume on jegyasa.com using Claude.",
+  "scripts": {
+    "sync": "node -e \"require('fs').copyFileSync('../assets/data/resume.json','src/resume.json')\"",
+    "test": "npm run sync && node --test test/*.test.mjs",
+    "deploy": "npm run sync && sam build && sam deploy --guided"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-ssm": "^3.0.0"
+  }
+}
