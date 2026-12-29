@@ -65,7 +65,7 @@ export function createHandler(deps) {
     let res;
     try {
       const client = await getClient();
-      const model = env.MODEL || "claude-opus-5-6";
+      const model = env.MODEL || "claude-haiku-5-5";
       // Haiku has no server-side refusal fallback; a refusal is handled below either way.
       const fallback = model.startsWith("claude-haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
       res = await client.beta.messages.create({

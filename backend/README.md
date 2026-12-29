@@ -48,8 +48,6 @@ Edit `assets/data/resume.json`. The page updates on the next push to `main`. The
 
 ## Model and cost
 
-The default model is `claude-opus-5-6` at low effort, the most capable option. It needs your Anthropic organisation to allow 30-day data retention. Refusal fallback is on, so if a question trips a safety check the request is retried on a fallback model instead of failing.
+The chat runs on `claude-haiku-5-5` at low effort. It is fast, very cheap and well suited to short answers drawn from one file. Even if all 500 daily questions are used, it costs well under a dollar a day. If a question trips Claude's safety checks, the visitor gets a polite redirect instead of an error.
 
-To run cheaper, redeploy with `--parameter-overrides Model=claude-haiku-5-5`. Haiku 5.5 costs roughly 40 times less per token and is plenty for short, grounded answers. Its refusals have no server-side fallback, and the handler already turns a refusal into a polite redirect.
-
-Rough worst case at the default daily cap (500 questions) on Opus: a few dollars a day. Set the Console spend limit to the most you're willing to lose in a month.
+To switch to the most capable model, redeploy with `--parameter-overrides Model=claude-opus-5-6`. It costs about 40 times more per token, needs your Anthropic organisation to allow 30-day data retention, and turns on automatic refusal fallback.

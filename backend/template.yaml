@@ -12,7 +12,7 @@ Parameters:
     Default: https://jegyasa.com,https://www.jegyasa.com
   Model:
     Type: String
-    Default: claude-opus-5-6
+    Default: claude-haiku-5-5
   LimitPerIpHour:
     Type: Number
     Default: 10

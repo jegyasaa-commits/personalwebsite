@@ -42,13 +42,13 @@ test("answers, keeps only known role ids, sends the expected request", async () 
   assert.equal(r.statusCode, 200);
   assert.deepEqual(JSON.parse(r.body), { answer: "She led it.", role_ids: ["role-1"], in_scope: true });
   const p = fc.calls[0];
-  assert.equal(p.model, "claude-opus-5-6");
+  assert.equal(p.model, "claude-haiku-5-5");
+  assert.equal(p.fallbacks, undefined);
   assert.equal(p.output_config.format.type, "json_schema");
   assert.deepEqual(p.output_config.format.schema.properties.role_ids.items.enum, resume.roles.map((x) => x.id));
   assert.equal(p.system[0].cache_control.type, "ephemeral");
   assert.ok(p.system[0].text.includes(resume.roles[1].id));
   assert.deepEqual(p.messages.map((m) => m.role), ["user", "assistant", "user"]);
-  assert.equal(p.fallbacks, "default");
 });
 
 test("per-IP hourly limit kicks in on the 11th question", async () => {
@@ -95,4 +95,10 @@ test("Haiku requests omit the server-side fallback", async () => {
   assert.equal(fc.calls[0].model, "claude-haiku-5-5");
   assert.equal(fc.calls[0].fallbacks, undefined);
   assert.equal(fc.calls[0].betas, undefined);
+});
+
+test("Opus requests keep the server-side fallback", async () => {
+  const fc = fakeClient(ok({ answer: "a", role_ids: [], in_scope: true }));
+  await make(fc, fakeDdb(), { MODEL: "claude-opus-5-6" })(ev({ question: "q" }));
+  assert.equal(fc.calls[0].fallbacks, "default");
 });
