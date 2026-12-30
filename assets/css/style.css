@@ -304,6 +304,37 @@ p { margin: 0 0 1em; }
 .resume-facts span { border: 1.5px solid var(--ink); border-radius: 999px; padding: 3px 12px; font-size: .88rem; background: var(--card); }
 .resume-facts:empty { display: none; }
 
+/* Resume chapters */
+.chapters { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.chapter { display: grid; grid-template-columns: 170px minmax(0, 1fr) 200px; gap: clamp(16px, 3vw, 36px); align-items: center; background: var(--card); border: 1.5px solid var(--ink); border-radius: var(--radius); padding: clamp(18px, 2.4vw, 26px) clamp(18px, 2.6vw, 30px); box-shadow: 0 4px 0 var(--ink); transition: opacity .3s, transform .3s var(--ease), box-shadow .3s; scroll-margin-top: 110px; }
+.chapter:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--ink); }
+.ch-meta { display: grid; gap: 4px; }
+.ch-when { font-size: .76rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.ch-org { font-family: var(--display); font-size: 1.25rem; line-height: 1.1; }
+.ch-main h3 { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; margin: 0 0 4px; }
+.ch-main p { margin: 0; color: var(--muted); }
+.ch-stat { border-left: 1.5px dashed var(--hair); padding-left: 18px; display: grid; gap: 2px; }
+.ch-stat strong { font-family: var(--serif); font-weight: 900; font-size: 1.8rem; line-height: 1; letter-spacing: -.01em; }
+.resume .chapter.tl-item .tl-title { box-shadow: none; }
+.ch-stat span { font-size: .82rem; color: var(--muted); line-height: 1.35; }
+.chapter:not(:has(.ch-stat)) { grid-template-columns: 170px minmax(0, 1fr); }
+.resume .chapter.is-dim, .resume .tag.is-dim, .resume .edu li.is-dim { opacity: .3; }
+.resume .chapter.is-match { background: color-mix(in srgb, var(--tint) 45%, var(--card)); }
+.resume .chapter.is-cited { background: color-mix(in srgb, var(--tint) 70%, var(--card)); box-shadow: 0 4px 0 var(--tint-ink); border-color: var(--tint-ink); }
+@media (max-width: 760px) {
+  .chapter, .chapter:not(:has(.ch-stat)) { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .ch-stat { border-left: 0; border-top: 1.5px dashed var(--hair); padding: 10px 0 0; grid-auto-flow: column; justify-content: start; align-items: center; gap: 12px; }
+}
+.resume-foot { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+@media (max-width: 860px) { .resume-foot { grid-template-columns: minmax(0, 1fr); } }
+.edu { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 12px; }
+.edu li { display: grid; gap: 2px; transition: opacity .3s; }
+.edu li.is-cited { background: color-mix(in srgb, var(--tint) 60%, transparent); border-radius: 6px; padding: 4px 6px; margin: -4px -6px; }
+.edu strong { font-weight: 500; }
+.edu span { color: var(--muted); font-size: .9rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tag { font-size: .85rem; border: 1px solid var(--ink); border-radius: 999px; padding: 3px 10px; transition: opacity .3s; }
+
 /* Ask my resume */
 .ask { background: var(--card); border: 1.5px solid var(--ink); border-radius: var(--radius); padding: clamp(20px, 3vw, 32px); box-shadow: 0 6px 0 var(--ink); max-width: 860px; margin: 0 auto; }
 .ask-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }

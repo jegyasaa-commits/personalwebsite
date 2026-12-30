@@ -480,10 +480,8 @@
     const chips = $$("[data-skill]", resume);
     let roles = [];
 
-    const setOpen = (item, open) => {
-      item.classList.toggle("is-open", open);
-      $(".tl-head", item).setAttribute("aria-expanded", open);
-    };
+    const eduBox = $("[data-resume-edu]", resume);
+    const setOpen = () => {};
     const pick = (skill) => {
       chips.forEach((c) => c.setAttribute("aria-pressed", c.dataset.skill === skill));
       let n = 0;
@@ -494,35 +492,33 @@
         if (hit && i.classList.contains("tl-item")) n++;
       });
       const total = roles.length;
-      if (count) count.textContent = skill === "all" ? `${total} chapters` : `${n} of ${total} chapters show this`;
+      if (count) count.textContent = skill === "all" ? "" : `${n} of ${total} roles`;
     };
     chips.forEach((c) => c.addEventListener("click", () => pick(c.dataset.skill)));
 
     const render = (data) => {
-      roles = data.roles || [];
+      const all = data.roles || [];
+      roles = all.filter((r) => r.page !== false && r.type !== "education" && r.card);
       const sum = $("[data-resume-summary]"), facts = $("[data-resume-facts]");
-      if (sum && data.summary) sum.textContent = data.summary;
+      if (sum && data.tagline) sum.textContent = data.tagline;
       if (facts) facts.replaceChildren(...[data.location?.split(".")[0], data.availability?.replace(/\.$/, "")].filter(Boolean).map((t) => el("span", null, t)));
-      rolesBox.replaceChildren();
-      roles.forEach((r, i) => {
-        const item = el("div", "tl-item");
-        item.id = `role-${r.id}`;
-        item.dataset.role = r.id;
-        item.dataset.skills = (r.skills || []).join(" ");
-        const head = el("button", "tl-head");
-        head.type = "button";
-        head.append(el("span", "tl-year", r.when), el("span", "tl-title", r.org ? `${r.title}, ${r.org}` : r.title), el("span", "tl-chev", "+"));
-        $(".tl-chev", head).setAttribute("aria-hidden", "true");
-        const body = el("div", "tl-body"), inner = el("div");
-        if (r.summary) inner.append(el("p", null, r.summary));
-        if (r.highlights?.length) { const ul = el("ul", "tl-points"); r.highlights.forEach((h) => ul.append(el("li", null, h))); inner.append(ul); }
-        body.append(inner);
-        item.append(head, body);
-        head.addEventListener("click", () => setOpen(item, !item.classList.contains("is-open")));
-        setOpen(item, i === 0);
-        rolesBox.append(item);
-      });
-      toolBox?.replaceChildren(...(data.toolkit || []).map((t) => { const li = el("li", null, t.label); li.dataset.skills = (t.skills || []).join(" "); return li; }));
+      rolesBox.replaceChildren(...roles.map((r) => {
+        const li = el("li", "tl-item chapter");
+        li.id = `role-${r.id}`; li.dataset.role = r.id; li.dataset.skills = (r.skills || []).join(" ");
+        const meta = el("div", "ch-meta");
+        meta.append(el("span", "ch-when", r.when), el("span", "ch-org", r.org));
+        const main = el("div", "ch-main");
+        main.append(el("h3", "tl-title", r.card.title), el("p", null, r.card.line));
+        li.append(meta, main);
+        if (r.card.stat) { const st = el("div", "ch-stat"); st.append(el("strong", null, r.card.stat.value), el("span", null, r.card.stat.label)); li.append(st); }
+        return li;
+      }));
+      eduBox?.replaceChildren(...all.filter((r) => r.type === "education").map((r) => {
+        const li = el("li"); li.id = `role-${r.id}`; li.dataset.skills = (r.skills || []).join(" ");
+        li.append(el("strong", "tl-title", r.title), el("span", null, `${r.org.split(",")[0]} · ${r.when.split(" to ").pop()}`));
+        return li;
+      }));
+      toolBox?.replaceChildren(...(data.toolkit_page || data.toolkit || []).map((t) => { const sp = el("span", "tag", t.label); sp.dataset.skills = (t.skills || []).join(" "); return sp; }));
       pick("all");
     };
 
@@ -544,9 +540,9 @@
 
       const bubble = (who, text) => { const b = el("div", `ask-msg ask-msg--${who}`); if (text != null) b.append(el("p", null, text)); log.append(b); log.scrollTop = log.scrollHeight; return b; };
       const cite = (ids) => {
-        $$(".tl-item", resume).forEach((i) => i.classList.remove("is-cited"));
+        $$(".is-cited", resume).forEach((i) => i.classList.remove("is-cited"));
         const hits = ids.map((id) => document.getElementById(`role-${id}`)).filter(Boolean);
-        hits.forEach((i) => { i.classList.add("is-cited"); setOpen(i, true); });
+        hits.forEach((i) => i.classList.add("is-cited"));
         return hits;
       };
 
@@ -578,7 +574,7 @@
         if (hits.length) {
           const row = el("div", "ask-cites");
           row.append(el("span", null, "From:"));
-          hits.forEach((h) => { const a = el("a", "ask-cite", $(".tl-title", h).textContent); a.href = `#${h.id}`; row.append(a); });
+          hits.forEach((h) => { const org = $(".ch-org", h)?.textContent; const a = el("a", "ask-cite", org ? `${$(".tl-title", h).textContent}, ${org}` : $(".tl-title", h).textContent); a.href = `#${h.id}`; row.append(a); });
           wait.append(row);
         }
         log.scrollTop = log.scrollHeight;

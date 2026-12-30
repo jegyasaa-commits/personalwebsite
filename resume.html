@@ -58,7 +58,7 @@
       <div class="container">
         <span class="kicker reveal">Resume</span>
         <h1 class="reveal">Resume, but make it <em>interactive</em>.</h1>
-        <p class="lead reveal" style="margin-inline:auto" data-resume-summary>Ask it a question or pick a skill. The roles that prove it light up.</p>
+        <p class="lead reveal" style="margin-inline:auto" data-resume-summary>Ask it anything, or pick a skill to see where it shows up.</p>
         <p class="resume-facts reveal" data-resume-facts></p>
       </div>
     </section>
@@ -94,29 +94,30 @@
           <div class="chips" role="group" aria-label="Highlight by skill">
             <button class="chip" type="button" data-skill="all" aria-pressed="true">Everything</button>
             <button class="chip" type="button" data-skill="strategy" aria-pressed="false">Strategy</button>
-            <button class="chip" type="button" data-skill="finance" aria-pressed="false">Finance and diligence</button>
+            <button class="chip" type="button" data-skill="finance" aria-pressed="false">Finance</button>
             <button class="chip" type="button" data-skill="ops" aria-pressed="false">Operations</button>
-            <button class="chip" type="button" data-skill="gtm" aria-pressed="false">Go-to-market</button>
-            <button class="chip" type="button" data-skill="ai" aria-pressed="false">AI and automation</button>
+            <button class="chip" type="button" data-skill="ai" aria-pressed="false">AI</button>
           </div>
           <p class="resume-count muted" data-resume-count aria-live="polite"></p>
         </div>
 
-        <div class="resume-grid">
-          <!-- Roles are rendered from assets/data/resume.json -->
-          <div class="timeline" data-resume-roles><p class="muted">Loading the resume…</p></div>
+        <!-- Cards are rendered from assets/data/resume.json -->
+        <ol class="chapters" data-resume-roles><li class="muted">Loading the resume…</li></ol>
 
-          <aside class="resume-side">
-            <div class="card">
-              <span class="kicker">Toolkit</span>
-              <ul class="skill-list" data-resume-toolkit></ul>
-            </div>
-            <div class="card card--tint">
-              <span class="kicker">Want the PDF?</span>
-              <p>I'll send the one-page version along with relevant examples.</p>
-              <a class="btn btn--solid btn--sm" href="contact.html?intent=hire">Ask for it <span class="arrow">→</span></a>
-            </div>
-          </aside>
+        <div class="resume-foot">
+          <div class="card">
+            <span class="kicker">Education</span>
+            <ul class="edu" data-resume-edu></ul>
+          </div>
+          <div class="card">
+            <span class="kicker">Toolkit</span>
+            <div class="tags" data-resume-toolkit></div>
+          </div>
+          <div class="card card--tint">
+            <span class="kicker">Want the full CV?</span>
+            <p>I'll send it with examples relevant to what you're building.</p>
+            <a class="btn btn--solid btn--sm" href="contact.html?intent=hire">Ask for it <span class="arrow">→</span></a>
+          </div>
         </div>
       </div>
     </section>

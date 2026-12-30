@@ -1,5 +1,5 @@
 {
-  "_readme": "Single source of truth for the resume. The resume page renders from this file and the AI backend answers only from it. Keep role ids short and stable (letters, digits, hyphens). skills use: strategy, finance, ops, gtm, ai.",
+  "_readme": "Single source of truth for the resume. The page shows only each role's card (title, line, stat) and the short tagline; the AI also reads summary and highlights. Role ids: short and stable. skills use: strategy, finance, ops, ai. Set page:false to keep a role off the page (the AI still knows it). type:education groups a role into the education line.",
   "name": "Jegyasa Gupta",
   "headline": "Strategic and operational thought partner for founders",
   "summary": "I turn a founder's priorities into plans, numbers and systems that run. I have spent seven years where strategy meets execution: regulatory reporting at NatWest, consulting from inside clients' CEO offices at Grant Thornton, and a founder's associate seat at a climate-tech AI startup. I do my best work in 0-to-1 environments with a written culture and room for deep, focused work.",
@@ -26,28 +26,34 @@
       "summary": "Strategy, operations and AI work for teams in financial services and AI.",
       "highlights": [
         "Evaluated AI model outputs for a financial services client, judged whether they held up, and specified where the dataset needed to improve."
-      ]
+      ],
+      "card": {
+        "title": "Independent consultant",
+        "line": "AI and strategy work for teams in financial services."
+      }
     },
     {
       "id": "rootbio",
       "when": "2025",
       "title": "Founder's Associate",
-      "org": "RootBio (formerly Agteria)",
+      "org": "RootBio",
       "skills": [
         "strategy",
         "finance",
-        "gtm",
-        "ai",
-        "ops"
+        "ai"
       ],
-      "summary": "Climate-tech AI startup. Worked directly with the CEO, first as an intern (June to August 2025), then on contract until December 2025, alongside the second year of the MBA.",
+      "summary": "Climate-tech AI startup, formerly named Agteria. Worked directly with the CEO, first as an intern (June to August 2025), then on contract until December 2025, alongside the second year of the MBA.",
       "highlights": [
         "Built an AI agent from scratch with Claude Code, connected to Notion, that cut the time spent preparing board presentations.",
         "Redesigned the financial model for investor conversations, with scenarios that are easy to change.",
         "Assessed the technical and financial feasibility of a carbon-credit platform.",
         "Interviewed agricultural and sustainability leaders on their willingness to sell credits and the prices buyers would pay, and mapped the market's headwinds, tailwinds and direction.",
         "Shaped communication strategy, go-to-market messaging and investor messaging."
-      ]
+      ],
+      "card": {
+        "title": "Founder's Associate",
+        "line": "Right hand to the CEO of a climate-tech AI startup: investor model, market research, and an AI agent that drafts board prep."
+      }
     },
     {
       "id": "grant-thornton",
@@ -57,8 +63,7 @@
       "skills": [
         "strategy",
         "finance",
-        "ops",
-        "gtm"
+        "ops"
       ],
       "summary": "Most work sat inside clients' CEO offices, with CEOs, CSOs and CISOs on the project teams. Led three analysts on engagement teams of three to seven, reporting to a director.",
       "highlights": [
@@ -70,16 +75,25 @@
         "Designed a loyalty programme for a UAE-based client: rewards, partners, go-to-market and unit economics.",
         "Built a framework benchmarking more than 60 Indian banks across 15 categories on about five years of data, for a media house's annual banking awards.",
         "Delegated to, assessed and upskilled three analysts."
-      ]
+      ],
+      "card": {
+        "title": "Senior Consultant",
+        "line": "Worked from inside clients' CEO offices on due diligence, operating models and new products.",
+        "stat": {
+          "value": "EUR 8M",
+          "label": "transactions from a product I wrote the business case for"
+        }
+      }
     },
     {
       "id": "natwest-associate",
-      "when": "2021 to 2022",
+      "when": "2019 to 2022",
       "title": "Associate, Regulatory Reporting",
-      "org": "NatWest Group (Delhi and London)",
+      "org": "NatWest Group",
       "skills": [
         "finance",
-        "ops"
+        "ops",
+        "ai"
       ],
       "summary": "Promoted from Senior Analyst. Moved from product-level to entity-level regulatory reporting, working with Treasury on liquidity.",
       "highlights": [
@@ -87,7 +101,15 @@
         "Sat on the automation committee as reporting extended to at least three more entities during the move from Basel II to Basel III.",
         "Supported the ICAAP and ILAAP teams with a large share of their calculations.",
         "Coordinated controllers across four to five countries while processes were automated."
-      ]
+      ],
+      "card": {
+        "title": "Senior Analyst to Associate",
+        "line": "Regulatory reporting to the Bank of England and DNB, and automation of the processes behind it.",
+        "stat": {
+          "value": "85%",
+          "label": "less processing time on a daily report I automated"
+        }
+      }
     },
     {
       "id": "natwest-analyst",
@@ -103,7 +125,8 @@
       "highlights": [
         "Automated a manual daily report by designing its data flow and logic. Processing time fell about 85 percent, saving about 7,000 hours and about EUR 200,000 in a year.",
         "Found a GBP 4.8 million reporting gap and closed it end to end."
-      ]
+      ],
+      "page": false
     },
     {
       "id": "family-business",
@@ -111,11 +134,11 @@
       "title": "Financial reporting and go-to-market strategy",
       "org": "Family packaging business",
       "skills": [
-        "finance",
-        "gtm"
+        "finance"
       ],
       "summary": "Ran financial reporting and go-to-market strategy for a 10-person packaging business.",
-      "highlights": []
+      "highlights": [],
+      "page": false
     },
     {
       "id": "mba",
@@ -126,7 +149,8 @@
         "strategy"
       ],
       "summary": "Focus on finance, entrepreneurship and innovation.",
-      "highlights": []
+      "highlights": [],
+      "type": "education"
     },
     {
       "id": "bcom",
@@ -135,7 +159,8 @@
       "org": "University of Delhi",
       "skills": [],
       "summary": "",
-      "highlights": []
+      "highlights": [],
+      "type": "education"
     }
   ],
   "toolkit": [
@@ -180,13 +205,12 @@
     {
       "label": "Go-to-market and monetisation",
       "skills": [
-        "gtm"
+        "strategy"
       ]
     },
     {
       "label": "Loyalty and payout economics",
       "skills": [
-        "gtm",
         "finance"
       ]
     },
@@ -226,6 +250,59 @@
       "label": "SAP, Bloomberg",
       "skills": [
         "finance"
+      ]
+    }
+  ],
+  "tagline": "Seven years turning strategy into execution, across banking, consulting and an AI startup.",
+  "toolkit_page": [
+    {
+      "label": "C-suite and board communication",
+      "skills": [
+        "strategy"
+      ]
+    },
+    {
+      "label": "Due diligence and data rooms",
+      "skills": [
+        "finance"
+      ]
+    },
+    {
+      "label": "Investor financial models",
+      "skills": [
+        "finance"
+      ]
+    },
+    {
+      "label": "Operating models and KPIs",
+      "skills": [
+        "ops"
+      ]
+    },
+    {
+      "label": "Workflow design and automation",
+      "skills": [
+        "ops",
+        "ai"
+      ]
+    },
+    {
+      "label": "Go-to-market and monetisation",
+      "skills": [
+        "strategy"
+      ]
+    },
+    {
+      "label": "AI agents (Claude Code, Notion)",
+      "skills": [
+        "ai"
+      ]
+    },
+    {
+      "label": "SQL, Python, Power BI",
+      "skills": [
+        "ai",
+        "ops"
       ]
     }
   ]
