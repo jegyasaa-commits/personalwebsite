@@ -300,6 +300,10 @@ p { margin: 0 0 1em; }
 .resume .tl-item.is-cited { background: color-mix(in srgb, var(--tint) 55%, transparent); border-radius: 8px; box-shadow: inset 4px 0 0 var(--tint-ink); }
 .resume .tl-item { scroll-margin-top: 110px; }
 
+.resume-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0 0; }
+.resume-facts span { border: 1.5px solid var(--ink); border-radius: 999px; padding: 3px 12px; font-size: .88rem; background: var(--card); }
+.resume-facts:empty { display: none; }
+
 /* Ask my resume */
 .ask { background: var(--card); border: 1.5px solid var(--ink); border-radius: var(--radius); padding: clamp(20px, 3vw, 32px); box-shadow: 0 6px 0 var(--ink); max-width: 860px; margin: 0 auto; }
 .ask-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }

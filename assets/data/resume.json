@@ -1,65 +1,232 @@
 {
-  "_readme": "Single source of truth for the resume. The resume page renders from this file and the AI backend answers only from it. Keep role ids short and stable (letters, digits, hyphens). skills use: ops, fundraising, hiring, strategy, ai.",
+  "_readme": "Single source of truth for the resume. The resume page renders from this file and the AI backend answers only from it. Keep role ids short and stable (letters, digits, hyphens). skills use: strategy, finance, ops, gtm, ai.",
   "name": "Jegyasa Gupta",
   "headline": "Strategic and operational thought partner for founders",
-  "summary": "[Two or three sentences in your own voice: who you are, what you do for founders, and what you are best at.]",
-  "location": "[City]",
-  "open_to": "Fractional chief of staff and founder's associate engagements with early-stage founders.",
+  "summary": "I turn a founder's priorities into plans, numbers and systems that run. I have spent seven years where strategy meets execution: regulatory reporting at NatWest, consulting from inside clients' CEO offices at Grant Thornton, and a founder's associate seat at a climate-tech AI startup. I do my best work in 0-to-1 environments with a written culture and room for deep, focused work.",
+  "location": "Rotterdam, Netherlands. Works remote, hybrid or on-site.",
+  "work_authorization": "Right to work in the Netherlands, no sponsorship needed.",
+  "languages": [
+    "English (fluent)",
+    "Hindi (fluent)",
+    "Dutch (beginner, A1)"
+  ],
+  "availability": "Available to start immediately.",
+  "open_to": "Chief of staff, founder's associate, and strategy and operations roles, full-time or as an independent advisor to founders. Especially interested in AI and finance companies.",
+  "working_style": "Goes to the source first, asks factual questions, then leads with the most obvious reasoning and builds alternatives around it. Thrives with long solo focus, a written culture and 0-to-1 builder mandates.",
   "roles": [
     {
       "id": "now",
-      "when": "Now",
-      "title": "Fractional chief of staff",
-      "org": "Independent",
-      "skills": ["ops", "strategy", "ai"],
-      "summary": "[Who you work with and the scope you own.]",
-      "highlights": ["[One outcome with a number in it.]"]
+      "when": "2026 to now",
+      "title": "Independent consultant",
+      "org": "Freelance",
+      "skills": [
+        "ai",
+        "strategy"
+      ],
+      "summary": "Strategy, operations and AI work for teams in financial services and AI.",
+      "highlights": [
+        "Evaluated AI model outputs for a financial services client, judged whether they held up, and specified where the dataset needed to improve."
+      ]
     },
     {
-      "id": "role-1",
-      "when": "20XX to 20XX",
-      "title": "[Role]",
-      "org": "[Company]",
-      "skills": ["ops", "fundraising"],
-      "summary": "[What you owned.]",
-      "highlights": ["[What changed because of you, and the proof.]"]
+      "id": "rootbio",
+      "when": "2025",
+      "title": "Founder's Associate",
+      "org": "RootBio (formerly Agteria)",
+      "skills": [
+        "strategy",
+        "finance",
+        "gtm",
+        "ai",
+        "ops"
+      ],
+      "summary": "Climate-tech AI startup. Worked directly with the CEO, first as an intern (June to August 2025), then on contract until December 2025, alongside the second year of the MBA.",
+      "highlights": [
+        "Built an AI agent from scratch with Claude Code, connected to Notion, that cut the time spent preparing board presentations.",
+        "Redesigned the financial model for investor conversations, with scenarios that are easy to change.",
+        "Assessed the technical and financial feasibility of a carbon-credit platform.",
+        "Interviewed agricultural and sustainability leaders on their willingness to sell credits and the prices buyers would pay, and mapped the market's headwinds, tailwinds and direction.",
+        "Shaped communication strategy, go-to-market messaging and investor messaging."
+      ]
     },
     {
-      "id": "role-2",
-      "when": "20XX to 20XX",
-      "title": "[Role]",
-      "org": "[Company]",
-      "skills": ["hiring", "ops"],
-      "summary": "[The team you built or the process you designed.]",
-      "highlights": ["[The result.]"]
+      "id": "grant-thornton",
+      "when": "2022 to 2024",
+      "title": "Senior Consultant, Business Consulting (Financial Services)",
+      "org": "Grant Thornton",
+      "skills": [
+        "strategy",
+        "finance",
+        "ops",
+        "gtm"
+      ],
+      "summary": "Most work sat inside clients' CEO offices, with CEOs, CSOs and CISOs on the project teams. Led three analysts on engagement teams of three to seven, reporting to a director.",
+      "highlights": [
+        "Ran private-equity due diligence on about six deals worth EUR 0.5 million to EUR 40 million, including the data room for a PayTech client's stake sale to a bulge-bracket bank.",
+        "Redesigned billing and invoicing at a PayTech company, fixing mismatched product names across teams and saving about EUR 200,000 in a year.",
+        "Redesigned an operating model (KPIs, review cadences and a performance matrix). Turnaround time fell 30 percent and productivity rose about 9.5 percent.",
+        "Wrote a board-ready business case for a rural banking product in about two weeks on thin data. Within two to three quarters the product reached about EUR 8 million in transactions and about 500,000 customers.",
+        "Redesigned a payout structure so a rural banking company could onboard more distribution partners.",
+        "Designed a loyalty programme for a UAE-based client: rewards, partners, go-to-market and unit economics.",
+        "Built a framework benchmarking more than 60 Indian banks across 15 categories on about five years of data, for a media house's annual banking awards.",
+        "Delegated to, assessed and upskilled three analysts."
+      ]
     },
     {
-      "id": "role-3",
-      "when": "20XX to 20XX",
-      "title": "[Role]",
-      "org": "[Company]",
-      "skills": ["strategy", "fundraising"],
-      "summary": "[The decision or analysis you led.]",
-      "highlights": ["[What it unlocked.]"]
+      "id": "natwest-associate",
+      "when": "2021 to 2022",
+      "title": "Associate, Regulatory Reporting",
+      "org": "NatWest Group (Delhi and London)",
+      "skills": [
+        "finance",
+        "ops"
+      ],
+      "summary": "Promoted from Senior Analyst. Moved from product-level to entity-level regulatory reporting, working with Treasury on liquidity.",
+      "highlights": [
+        "Calculated large exposures that triggered tier-one and tier-two adjustments.",
+        "Sat on the automation committee as reporting extended to at least three more entities during the move from Basel II to Basel III.",
+        "Supported the ICAAP and ILAAP teams with a large share of their calculations.",
+        "Coordinated controllers across four to five countries while processes were automated."
+      ]
     },
     {
-      "id": "edu",
-      "when": "20XX",
-      "title": "[Degree]",
-      "org": "[University]",
-      "skills": ["strategy"],
-      "summary": "[What you studied and anything you led there.]",
+      "id": "natwest-analyst",
+      "when": "2019 to 2020",
+      "title": "Senior Analyst, Regulatory Reporting and Compliance",
+      "org": "NatWest Group (Delhi and London)",
+      "skills": [
+        "finance",
+        "ops",
+        "ai"
+      ],
+      "summary": "Reported market, counterparty credit, credit and settlement risk on OTC and repo holdings to the Bank of England, DNB and other regulators, in a team of seven to eight reporting to the senior vice president.",
+      "highlights": [
+        "Automated a manual daily report by designing its data flow and logic. Processing time fell about 85 percent, saving about 7,000 hours and about EUR 200,000 in a year.",
+        "Found a GBP 4.8 million reporting gap and closed it end to end."
+      ]
+    },
+    {
+      "id": "family-business",
+      "when": "2018 to 2019",
+      "title": "Financial reporting and go-to-market strategy",
+      "org": "Family packaging business",
+      "skills": [
+        "finance",
+        "gtm"
+      ],
+      "summary": "Ran financial reporting and go-to-market strategy for a 10-person packaging business.",
+      "highlights": []
+    },
+    {
+      "id": "mba",
+      "when": "2024 to 2026",
+      "title": "MBA",
+      "org": "IESE Business School, Barcelona",
+      "skills": [
+        "strategy"
+      ],
+      "summary": "Focus on finance, entrepreneurship and innovation.",
+      "highlights": []
+    },
+    {
+      "id": "bcom",
+      "when": "2015 to 2018",
+      "title": "Bachelor of Commerce",
+      "org": "University of Delhi",
+      "skills": [],
+      "summary": "",
       "highlights": []
     }
   ],
   "toolkit": [
-    { "label": "Operating cadence and OKRs", "skills": ["ops"] },
-    { "label": "Board and investor updates", "skills": ["ops"] },
-    { "label": "Data rooms and pipeline", "skills": ["fundraising"] },
-    { "label": "Financial models", "skills": ["fundraising", "strategy"] },
-    { "label": "Scorecards and interview loops", "skills": ["hiring"] },
-    { "label": "Market and pricing analysis", "skills": ["strategy"] },
-    { "label": "LLM workflows and agents", "skills": ["ai"] },
-    { "label": "Notion, Airtable, Zapier", "skills": ["ai", "ops"] }
+    {
+      "label": "C-suite and board communication",
+      "skills": [
+        "strategy"
+      ]
+    },
+    {
+      "label": "Board business cases",
+      "skills": [
+        "strategy",
+        "finance"
+      ]
+    },
+    {
+      "label": "Due diligence and data rooms",
+      "skills": [
+        "finance"
+      ]
+    },
+    {
+      "label": "Investor financial models",
+      "skills": [
+        "finance"
+      ]
+    },
+    {
+      "label": "Operating models and KPIs",
+      "skills": [
+        "ops"
+      ]
+    },
+    {
+      "label": "Workflow design and automation",
+      "skills": [
+        "ops",
+        "ai"
+      ]
+    },
+    {
+      "label": "Go-to-market and monetisation",
+      "skills": [
+        "gtm"
+      ]
+    },
+    {
+      "label": "Loyalty and payout economics",
+      "skills": [
+        "gtm",
+        "finance"
+      ]
+    },
+    {
+      "label": "Regulatory reporting (Basel III, ICAAP, ILAAP)",
+      "skills": [
+        "finance"
+      ]
+    },
+    {
+      "label": "AI agents (Claude Code, Notion)",
+      "skills": [
+        "ai"
+      ]
+    },
+    {
+      "label": "AI output evaluation",
+      "skills": [
+        "ai"
+      ]
+    },
+    {
+      "label": "SQL, Python, R",
+      "skills": [
+        "ai",
+        "ops"
+      ]
+    },
+    {
+      "label": "Excel, Power BI, Tableau",
+      "skills": [
+        "finance",
+        "ops"
+      ]
+    },
+    {
+      "label": "SAP, Bloomberg",
+      "skills": [
+        "finance"
+      ]
+    }
   ]
 }

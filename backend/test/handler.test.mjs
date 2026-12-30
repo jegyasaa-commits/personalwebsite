@@ -37,10 +37,10 @@ test("validates the question", async () => {
 });
 
 test("answers, keeps only known role ids, sends the expected request", async () => {
-  const fc = fakeClient(ok({ answer: "She led it.", role_ids: ["role-1", "made-up", "role-1"], in_scope: true }));
+  const fc = fakeClient(ok({ answer: "She led it.", role_ids: ["grant-thornton", "made-up", "grant-thornton"], in_scope: true }));
   const r = await make(fc)(ev({ question: "Has she led a fundraise?", history: [{ q: "Hi", a: "Hello" }, { q: 5, a: "bad" }] }));
   assert.equal(r.statusCode, 200);
-  assert.deepEqual(JSON.parse(r.body), { answer: "She led it.", role_ids: ["role-1"], in_scope: true });
+  assert.deepEqual(JSON.parse(r.body), { answer: "She led it.", role_ids: ["grant-thornton"], in_scope: true });
   const p = fc.calls[0];
   assert.equal(p.model, "claude-haiku-5-5");
   assert.equal(p.fallbacks, undefined);

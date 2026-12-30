@@ -500,6 +500,9 @@
 
     const render = (data) => {
       roles = data.roles || [];
+      const sum = $("[data-resume-summary]"), facts = $("[data-resume-facts]");
+      if (sum && data.summary) sum.textContent = data.summary;
+      if (facts) facts.replaceChildren(...[data.location?.split(".")[0], data.availability?.replace(/\.$/, "")].filter(Boolean).map((t) => el("span", null, t)));
       rolesBox.replaceChildren();
       roles.forEach((r, i) => {
         const item = el("div", "tl-item");
